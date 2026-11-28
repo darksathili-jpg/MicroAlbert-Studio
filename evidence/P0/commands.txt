@@ -1,0 +1,13 @@
+git ls-remote https://github.com/darksathili-jpg/MicroAlbert-Studio.git
+git clone https://github.com/darksathili-jpg/MicroAlbert-Studio.git /workspace/MicroAlbert-Studio
+unzip -t /workspace/.codex-attachments/*/*/MicroAlbert-Studio-Codex-V1.zip
+unzip -q /workspace/.codex-attachments/*/*/MicroAlbert-Studio-Codex-V1.zip
+sha256sum /workspace/.codex-attachments/*/*/MicroAlbert-Studio-Codex-V1.zip
+python tools/check.py
+python -m unittest discover -s tools -p test_check.py -v
+python tools/preflight.py --network --out evidence/P0/preflight.json
+
+SHA-256 observé de l’archive :
+d40290dac961b3f70e553b5481ec2f9abf924553a8d2309c6272e90c1c59d5c3
+
+Git et les sondes HTTPS utilisent le réseau autorisé lorsque le proxy est inaccessible depuis le sandbox de commandes.

@@ -1,0 +1,187 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu": {
+    "exit": 0,
+    "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  3\nOn-line CPU(s) list:                     0-2\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9V74 80-Core Processor\nCPU family:                              25\nModel:                                   17\nThread(s) per core:                      1\nCore(s) per socket:                      3\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5192.29\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext cpuid_fault vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               64 KiB (2 instances)\nL1i cache:                               64 KiB (2 instances)\nL2 cache:                                2 MiB (2 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-2\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers\nVulnerability Spectre v2:                Vulnerable; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+    "stderr": ""
+  },
+  "memory": {
+    "exit": 0,
+    "stdout": "total        used        free      shared  buff/cache   available\nMem:           9.7Gi       721Mi       8.9Gi       108Ki       418Mi       9.0Gi\nSwap:             0B          0B          0B",
+    "stderr": ""
+  },
+  "device_nodes": {
+    "/dev/video*": [],
+    "/dev/snd/*": [],
+    "/dev/dri/*": []
+  },
+  "tools": {
+    "git": {
+      "path": "/usr/local/bin/git",
+      "probe": {
+        "exit": 0,
+        "stdout": "git version 2.56.1",
+        "stderr": ""
+      }
+    },
+    "gh": {
+      "path": "/usr/bin/gh",
+      "probe": {
+        "exit": 0,
+        "stdout": "gh version 2.46.0 (2025-01-13 Debian 2.46.0-3)\nhttps://github.com/cli/cli/releases/tag/v2.46.0",
+        "stderr": ""
+      }
+    },
+    "node": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "probe": {
+        "exit": 0,
+        "stdout": "v24.22.3",
+        "stderr": ""
+      }
+    },
+    "npm": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+      "probe": {
+        "exit": 0,
+        "stdout": "11.19.1",
+        "stderr": ""
+      }
+    },
+    "python": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "probe": {
+        "exit": 0,
+        "stdout": "Python 3.12.14",
+        "stderr": ""
+      }
+    },
+    "blender": {
+      "path": "/usr/bin/blender",
+      "probe": {
+        "exit": 0,
+        "stdout": "Blender 4.3.2",
+        "stderr": ""
+      }
+    },
+    "ffmpeg": {
+      "path": "/usr/bin/ffmpeg",
+      "probe": {
+        "exit": 0,
+        "stdout": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100",
+        "stderr": ""
+      }
+    },
+    "ffprobe": {
+      "path": "/usr/bin/ffprobe",
+      "probe": {
+        "exit": 0,
+        "stdout": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100",
+        "stderr": ""
+      }
+    },
+    "chromium": {
+      "path": "/usr/bin/chromium",
+      "probe": {
+        "exit": 0,
+        "stdout": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+        "stderr": ""
+      }
+    },
+    "inkscape": {
+      "path": "/usr/bin/inkscape",
+      "probe": {
+        "exit": 0,
+        "stdout": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+        "stderr": ""
+      }
+    },
+    "gimp": {
+      "path": "/usr/bin/gimp",
+      "probe": {
+        "exit": 0,
+        "stdout": "GNU Image Manipulation Program version 3.0.4",
+        "stderr": ""
+      }
+    },
+    "krita": {
+      "path": null,
+      "probe": null
+    },
+    "obs": {
+      "path": null,
+      "probe": null
+    },
+    "espeak": {
+      "path": null,
+      "probe": null
+    },
+    "espeak-ng": {
+      "path": null,
+      "probe": null
+    }
+  },
+  "references": {
+    "sha256": {
+      "references/A01-validee.png": "3a00f30532f593091e3ca2bf3a18000162a0dc87632d30e0bf1f5958723b1d0d",
+      "references/etude-non-validee.png": "7664d03e8c3aede8368dbcfdf6b0be0b05a59447492b61c1b210dd19cf731c0c",
+      "references/illustration-rig-non-fonctionnel.png": "dedcbc0ea92421537b49697e8fc5a957666da4571da2e08f706e25b9f575847c",
+      "references/original.webp": "4a7aa8b5e1d9db25a6a258740157d71a407d1722edd4bb29b259899c377c73ea"
+    },
+    "match": true
+  },
+  "kit": {
+    "exit": 0,
+    "stdout": "PASS: kit integrity only (not application)",
+    "stderr": ""
+  },
+  "kit_tests": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": "test_tamper (test_check.Integrity.test_tamper) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.085s\n\nOK"
+  },
+  "documentation": {
+    "live2d_sdk": {
+      "url": "https://docs.live2d.com/en/cubism-sdk-manual/top/",
+      "exit": 0,
+      "stdout": "200 https://docs.live2d.com/en/cubism-sdk-manual/top/",
+      "stderr": ""
+    },
+    "live2d_license": {
+      "url": "https://www.live2d.com/en/cubism-sdk/license/",
+      "exit": 0,
+      "stdout": "200 https://www.live2d.com/en/sdk/license/",
+      "stderr": ""
+    },
+    "pixijs": {
+      "url": "https://pixijs.com/",
+      "exit": 0,
+      "stdout": "200 https://pixijs.com/",
+      "stderr": ""
+    },
+    "blender": {
+      "url": "https://docs.blender.org/manual/en/latest/",
+      "exit": 0,
+      "stdout": "403 https://docs.blender.org/manual/en/latest/",
+      "stderr": ""
+    },
+    "three": {
+      "url": "https://threejs.org/docs/",
+      "exit": 0,
+      "stdout": "200 https://threejs.org/docs/",
+      "stderr": ""
+    },
+    "mediapipe": {
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker",
+      "exit": 0,
+      "stdout": "200 https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker",
+      "stderr": ""
+    },
+    "obs": {
+      "url": "https://obsproject.com/",
+      "exit": 0,
+      "stdout": "200 https://obsproject.com/",
+      "stderr": ""
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# MicroAlbert Studio — kit de pilotage V1
+Extraire dans un nouveau dossier, ouvrir ce dossier dans Codex local Windows. Lire START.txt et transmettre son contenu. Aucun dépôt distant n'est présumé. Le kit ne contient ni application finale ni rig. Python 3.10+ suffit pour vérifier le kit : `python tools/check.py`. Les dépendances de production seront déterminées en P0. Conserver les références hors des sorties de build. Une seule validation artistique supplémentaire : la vidéo pilote, puis recette physique finale. Les permissions de l'environnement restent applicables.
