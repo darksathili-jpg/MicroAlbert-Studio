@@ -1,0 +1,16 @@
+{
+  "scope": "Contrôle isolé de l’instrumentation avec motif graphique abstrait et piste eSpeak locale",
+  "injectedAudioDelayMs": 200,
+  "clean": {
+    "status": "PASS",
+    "limitMs": 80,
+    "maxAbsOffsetMs": 16.009
+  },
+  "shifted": {
+    "status": "FAIL",
+    "limitMs": 80,
+    "maxAbsOffsetMs": 214.422
+  },
+  "events": 12,
+  "maximumAbsoluteAddedDelayErrorMs": 0.0
+}

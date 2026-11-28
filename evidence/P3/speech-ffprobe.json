@@ -1,0 +1,16 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "flac",
+            "sample_rate": "22050",
+            "channels": 1,
+            "duration": "60.000000"
+        }
+    ]
+}

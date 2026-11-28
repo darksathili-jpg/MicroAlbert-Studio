@@ -1,0 +1,14 @@
+python tools/install_model.py
+python tools/smoke_browser.py --check-no-camera --report evidence/P3/browser-smoke.json
+python tools/benchmark_renderers.py --port 8023 --engines three --inference-only --out evidence/P3/tracking-static --inference-image /tmp/microalbert-mediapipe-portrait.jpg
+python tools/smoke_recording.py --report evidence/P3/recording-smoke.json
+python tools/pilot_capture.py --engine three
+python tools/pilot_sync.py --video evidence/P3/pilote.mp4 --report evidence/P3/sync-results.json
+python -m unittest discover -s tools -v
+npm test
+python tools/hash_evidence.py --verify P0 P1 P2 P3
+
+Les essais Chromium et leurs serveurs de boucle locale utilisent l’exécution autorisée dans l’environnement Cloud.
+Les commandes de synthèse eSpeak NG et les contrôles d’injection sont détaillés dans parole.md et review/.
+
+La capture de poses P3 appelle window.microAlbert.renderAt() via la route locale /studio/?capture=1. Les repères sont 0, 41500, 43000, 7180, 36000 et 37000 ms. Le canvas a été exporté avec toDataURL, puis les recadrages ont été assemblés avec Pillow. Le pixel (0, 0) avait une valeur alpha nulle dans toutes les captures.

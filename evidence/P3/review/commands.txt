@@ -1,0 +1,15 @@
+À lancer depuis le dépôt après export des actifs, installation des dépendances locales, exécution du benchmark et génération du pilote. Les journaux d’injection contiennent aussi les sous-commandes et les codes de sortie.
+
+python evidence/P3/review/run_kit_review.py > evidence/P3/review/kit-observations.json
+python evidence/P3/review/run_layer_review.py > evidence/P3/review/layer-observations.json
+python evidence/P3/review/run_tracking_review.py > evidence/P3/review/tracking-observations.json
+python evidence/P3/review/run_eye_frame_review.py pixi three > evidence/P3/review/eye-frame-observations.json
+python evidence/P3/review/run_latency_review.py > evidence/P3/review/latency-observations.json
+python evidence/P3/review/run_network_review.py --engine pixi --probe-vision > evidence/P3/review/network-pixi.json
+python evidence/P3/review/run_network_review.py --engine three > evidence/P3/review/network-three.json
+python evidence/P3/review/run_metrics_review.py > evidence/P3/review/metrics-observations.json
+python evidence/P3/review/run_audio_review.py --video evidence/P3/pilote.mp4 > evidence/P3/review/audio-observations.json
+python evidence/P3/review/run_video_frames.py evidence/P3/pilote.mp4 evidence/P3/sync-reference.json evidence/P3/review
+python evidence/P3/review/run_evidence_review.py evidence/P3/review/required-delivery.json --probe 'Contrôle du montage sur trois fonds' > evidence/P3/review/evidence-observations.json
+
+Le contrôle de présence renvoie 2 tant que des preuves obligatoires restent bloquées. Les essais Playwright Chromium utilisent un serveur HTTP temporaire lié à 127.0.0.1 et bloquent les destinations externes. Les répertoires de mutation sont supprimés après comparaison avec leurs témoins.

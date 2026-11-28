@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "metric": "Latence entre mouvement physique et changement visible à l’écran",
+  "unit": "ms",
+  "p50Ms": null,
+  "p95Ms": null,
+  "samples": [],
+  "reason": "Machine de test Linux sans périphériques physiques caméra/micro et sans poste Windows cible ni caméra externe étalonnée.",
+  "protocol": {
+    "capture": "Filmer ensemble le visage de l’opérateur et l’écran avec une caméra externe à au moins 240 images par seconde. Vérifier la cadence de référence et la synchronisation sur un signal visible dans le champ.",
+    "events": "Collecter séparément ouvertures de bouche et clignements brusques après 10 secondes d’échauffement. Horodater le début observable de chaque mouvement sur le visage et son premier changement correspondant à l’écran sur les mêmes images.",
+    "calculation": "Convertir chaque différence d’index d’image en millisecondes à partir de la cadence mesurée. Rapporter les résultats bruts et le p95, ainsi que l’incertitude de segmentation et de cadence.",
+    "threshold": "p95 ≤ 150 ms minimum et ≤ 100 ms souhaité selon la recette.",
+    "privacy": "Ne conserver dans le dépôt que les mesures et le protocole, sans images ni son personnels."
+  }
+}

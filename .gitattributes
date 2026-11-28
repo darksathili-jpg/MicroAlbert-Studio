@@ -1,0 +1,2 @@
+* text=auto eol=lf
+evidence/P2/*-raw.csv -text

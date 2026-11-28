@@ -1,0 +1,87 @@
+{
+  "statut": "PASS",
+  "portée": "Sensibilité du contrôle de structure aux substitutions sur le calque face.",
+  "calque testé": "layers/face.png",
+  "témoin": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-rwtm72w7/assets/avatar/manifest.json"
+    ],
+    "code": 0,
+    "stdout": "PASS structure des actifs : 19 calques indépendants.\n",
+    "stderr": ""
+  },
+  "réexport témoin": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/export_avatar.py",
+      "--verify"
+    ],
+    "code": 0,
+    "stdout": "19 independent layers and neutral montage verified\n",
+    "stderr": ""
+  },
+  "planche A01 brute": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-rwtm72w7/assets/avatar/manifest.json"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "FAIL structure des actifs : PNG RGBA de dimensions communes requis pour face\n"
+  },
+  "planche A01 RGBA avec marge transparente": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-rwtm72w7/assets/avatar/manifest.json"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "FAIL structure des actifs : Empreinte du fichier incohérente pour face\n"
+  },
+  "calque RGBA opaque": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-rwtm72w7/assets/avatar/manifest.json"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "FAIL structure des actifs : Calque vide ou absence de marge transparente pour face\n"
+  },
+  "planche repadée avec empreinte recalculée": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/export_avatar.py",
+      "--verify"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/microalbert-layer-review-rwtm72w7/tools/export_avatar.py\", line 178, in <module>\n    main()\n  File \"/tmp/microalbert-layer-review-rwtm72w7/tools/export_avatar.py\", line 171, in main\n    verify(folder)\n  File \"/tmp/microalbert-layer-review-rwtm72w7/tools/export_avatar.py\", line 160, in verify\n    raise ValueError(f\"Published pixels differ from source: {file}\")\nValueError: Published pixels differ from source: layers/face.png\n"
+  },
+  "restauration": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-rwtm72w7/assets/avatar/manifest.json"
+    ],
+    "code": 0,
+    "stdout": "PASS structure des actifs : 19 calques indépendants.\n",
+    "stderr": ""
+  },
+  "réexport après restauration": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/export_avatar.py",
+      "--verify"
+    ],
+    "code": 0,
+    "stdout": "19 independent layers and neutral montage verified\n",
+    "stderr": ""
+  },
+  "copie restaurée identique": true,
+  "source identique": true
+}

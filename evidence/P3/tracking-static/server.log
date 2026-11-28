@@ -1,0 +1,20 @@
+http://127.0.0.1:8023/studio/
+127.0.0.1 - - [28/Nov/2026 05:14:25] "GET /studio/ HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/?capture=1&engine=three&witness=1 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/studio.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/recording.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/renderer.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/replay.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/tracking.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /studio/pixi-loader.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /node_modules/three/build/three.module.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /node_modules/three/build/three.core.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /node_modules/three/examples/jsm/loaders/GLTFLoader.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /node_modules/three/examples/jsm/utils/BufferGeometryUtils.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:28] "GET /node_modules/three/examples/jsm/utils/SkeletonUtils.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:29] "GET /studio/three/morph-plane.glb HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:30] "GET /node_modules/@mediapipe/tasks-vision/vision_bundle.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:30] "GET /node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:31] "GET /node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:14:31] "GET /studio/local/vision/face_landmarker.task HTTP/1.1" 200 -

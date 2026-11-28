@@ -36,7 +36,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "b0a22fb01778323d15b6e0edb12d89d6c3c8b86c740697bf287411b40cdc7f86"
+      "sha256": "cd9b8d19ed79ffa7fe087c12eb5cdea59982275b9a2d0fedc2342ade4ba8a825"
     },
     {
       "id": "neck",
@@ -78,7 +78,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "40b83f8868ddf1d142313a30be8204aa0cc2adf97897266afa2ee228ed044005"
+      "sha256": "4f26829b17d4cd5b3f3dc142ac6a7defc2248182e4373b96e68bbfd6f2059d7f"
     },
     {
       "id": "ear-right",
@@ -97,7 +97,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "3d025c7db2ba7aa4f8413babdba3e473722e162f55455c9dd66e4a42c0414354"
+      "sha256": "e3b2f9d0551cf1a60f9c628f50fbd927cec267fdcef27a009d957291713d4919"
     },
     {
       "id": "ear-left",
@@ -116,7 +116,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "265f4b4b0bcbb1906c20aa51edcfbd508a53ca6961733884209e11311b667e36"
+      "sha256": "2eed8cbafdf02d7ea119d17948430f746d0c6e9da66d279141ad368795c82f42"
     },
     {
       "id": "face",
@@ -143,7 +143,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "aca49504b3db7e3cd3a5a4bb2390e218df9fa0dc46fdbde54abbb2dcbf69702e"
+      "sha256": "82c38ea4c6a600a86405ce05dccbe3c3cc61b869d037d34875ecce43880b10f1"
     },
     {
       "id": "eye-right",
@@ -414,7 +414,7 @@
       },
       "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
       "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
-      "sha256": "4ef7331006edb90c9d7babb62918e1046c3e8ab67a24a7ae76f4dc57e55f3bdd"
+      "sha256": "0df78ec36327e89124db86d29950c367e2dac7c5598e901d4870d44fbe6d2b73"
     }
   ]
 }

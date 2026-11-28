@@ -59,11 +59,14 @@ def inference(page, image, count):
       const model = await createLocalFaceLandmarker();
       try {
         let result, timestamp = performance.now();
-        const samples = [];
+        const samples = [], expressions = [];
         for (let index = 0; index < count + 10; index++) {
           const begin = performance.now();
           result = model.detectForVideo(input, timestamp);
-          if (index >= 10) samples.push(performance.now() - begin);
+          if (index >= 10) {
+            samples.push(performance.now() - begin);
+            expressions.push(mediapipeExpression(result));
+          }
           timestamp += 34;
         }
         let absent;
@@ -77,7 +80,7 @@ def inference(page, image, count):
           matrix: result.facialTransformationMatrixes[0]?.data ?? [],
           frame: mediapipeExpression(result),
           blankFaceCount: absent.faceLandmarks.length,
-          inferenceMs: samples,
+          inferenceMs: samples, expressions,
         };
       } finally { model.close(); }
     }""", {"source": "data:image/jpeg;base64," + base64.b64encode(image.read_bytes()).decode(), "count": count})
@@ -161,6 +164,11 @@ def main():
                     result = inference(page, args.inference_image, 30)
                     result["imageSha256"] = hashlib.sha256(args.inference_image.read_bytes()).hexdigest()
                     result["p95InferenceMs"] = p95(result["inferenceMs"])
+                    if all(result["expressions"]):
+                        result["staticImageStdDev"] = {
+                            key: statistics.stdev(frame[key] for frame in result["expressions"])
+                            for key in ("yaw", "pitch", "roll", "jawOpen")
+                        }
                     result["external"] = external
                     result["errors"] = errors
                     if result["count"] != 478 or result["categories"] != 52 or result["frame"] is None or result["blankFaceCount"] != 0 or external or errors:

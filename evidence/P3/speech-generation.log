@@ -1,0 +1,18 @@
+{
+  "espeak": "1.52.0",
+  "audio": "evidence/P3/speech.flac",
+  "sampleRate": 22050,
+  "utterances": [
+    {
+      "text": "Bonjour, je suis microAlbert. Aujourd’hui, nous allons découvrir comment un modèle de langage transforme une phrase en une succession de tokens.",
+      "startMs": 10500,
+      "endMs": 19998.549
+    },
+    {
+      "text": "Une question ? Où commence le prochain token ?",
+      "startMs": 28000,
+      "endMs": 31456.553
+    }
+  ],
+  "cueCount": 129
+}

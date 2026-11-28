@@ -6,3 +6,5 @@ node_modules/
 .env.*
 studio/local/vision/*.task
 *.blend1
+
+*.working.mp4

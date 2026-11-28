@@ -1,0 +1,9 @@
+test_bilabial_closure_and_rounded_french_vowels (test_pilot_sync.SpeechTest.test_bilabial_closure_and_rounded_french_vowels) ... ok
+test_centers_follow_samples_and_duplicate_clause_pause_is_replaced (test_pilot_sync.SpeechTest.test_centers_follow_samples_and_duplicate_clause_pause_is_replaced) ... ok
+test_audio_timestamp_and_sample_delay (test_pilot_sync.SyncTest.test_audio_timestamp_and_sample_delay) ... ok
+test_image_series_matches_shifted_visible_motion (test_pilot_sync.SyncTest.test_image_series_matches_shifted_visible_motion) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.083s
+
+OK

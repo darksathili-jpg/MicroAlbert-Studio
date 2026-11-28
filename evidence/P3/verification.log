@@ -1,0 +1,42 @@
+v24.22.3
+Python 3.12.14
+
+> test
+> node --test --test-isolation=none studio/*.test.mjs
+
+✔ le replay déterministe atteint les regards et rotations contractuels et signale la perte (6.879945ms)
+✔ les yeux anatomiques restent séparés de l’adaptateur jusqu’aux calques animés (0.58808ms)
+✔ le filtre rejette NaN et les horodatages rétrogrades, tient puis revient au neutre (0.453427ms)
+✔ la calibration soustrait la pose et l’expression médianes (0.884479ms)
+✔ le replay interpole les paramètres de parole aux timestamps fournis (0.31071ms)
+✔ la pose MediaPipe décode une rotation colonne-major indépendamment de la translation (0.258642ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 65.022394
+test_tamper (test_check.Integrity.test_tamper) ... ok
+test_bilabial_closure_and_rounded_french_vowels (test_pilot_sync.SpeechTest.test_bilabial_closure_and_rounded_french_vowels) ... ok
+test_centers_follow_samples_and_duplicate_clause_pause_is_replaced (test_pilot_sync.SpeechTest.test_centers_follow_samples_and_duplicate_clause_pause_is_replaced) ... ok
+test_audio_timestamp_and_sample_delay (test_pilot_sync.SyncTest.test_audio_timestamp_and_sample_delay) ... ok
+test_image_series_matches_shifted_visible_motion (test_pilot_sync.SyncTest.test_image_series_matches_shifted_visible_motion) ... ok
+test_private_artifacts_and_traversal_are_unserved (test_serve.LocalServerTest.test_private_artifacts_and_traversal_are_unserved) ... 127.0.0.1 - - [28/Nov/2026 05:16:47] code 404, message Not Found
+127.0.0.1 - - [28/Nov/2026 05:16:47] "GET /evidence/P3/pilot.mp4 HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 05:16:47] code 404, message Not Found
+127.0.0.1 - - [28/Nov/2026 05:16:47] "GET /private.txt HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 05:16:47] code 404, message Not Found
+127.0.0.1 - - [28/Nov/2026 05:16:47] "GET /studio/%2e%2e/private.txt HTTP/1.1" 404 -
+ok
+test_public_aliases_and_headers (test_serve.LocalServerTest.test_public_aliases_and_headers) ... 127.0.0.1 - - [28/Nov/2026 05:16:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:16:48] "HEAD /studio/ HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 05:16:48] "GET /studio/local/vision/vision_bundle.mjs HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.689s
+
+OK
+PASS structure des actifs : 19 calques indépendants.

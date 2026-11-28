@@ -1,0 +1,49 @@
+{
+  "statut": "PASS",
+  "portée": "Convention anatomique dans l’adaptateur et rejet de paramètres non finis. Aucun flux webcam.",
+  "témoin": {
+    "commande": [
+      "node",
+      "--input-type=module"
+    ],
+    "NaN injecté": false,
+    "code": 0,
+    "stdout": "{\"left\":[0.82,0.03],\"right\":[0.01,0.76]}\n{\"accepted\":true,\"yaw\":4.422036527574404,\"poseFinite\":true,\"mappedRejected\":false}\n",
+    "stderr": ""
+  },
+  "inversion des canaux": {
+    "commande": [
+      "node",
+      "--input-type=module"
+    ],
+    "NaN injecté": false,
+    "code": 1,
+    "stdout": "",
+    "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: clignement gauche anatomique\n+ actual - expected\n\n  [\n+   0.03,\n    0.82,\n-   0.03\n  ]\n\n    at file:///tmp/microalbert-tracking-review-s06_sn75/[eval1]:15:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async node:internal/modules/esm/loader:223:26\n    at async ModuleLoader.executeModuleJob (node:internal/modules/esm/loader:220:20)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: [ 0.03, 0.82 ],\n  expected: [ 0.82, 0.03 ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.3\n"
+  },
+  "valeur non finie": {
+    "commande": [
+      "node",
+      "--input-type=module"
+    ],
+    "NaN injecté": true,
+    "code": 23,
+    "stdout": "{\"left\":[0.82,0.03],\"right\":[0.01,0.76]}\n{\"accepted\":false,\"yaw\":5.999999917278645,\"poseFinite\":true,\"mappedRejected\":true}\n",
+    "stderr": ""
+  },
+  "restauration": {
+    "commande": [
+      "node",
+      "--input-type=module"
+    ],
+    "NaN injecté": false,
+    "code": 0,
+    "stdout": "{\"left\":[0.82,0.03],\"right\":[0.01,0.76]}\n{\"accepted\":true,\"yaw\":4.422036527574404,\"poseFinite\":true,\"mappedRejected\":false}\n",
+    "stderr": ""
+  },
+  "sha256 source": {
+    "initial": "34caace492b663fdbde89916aebfb29ef110b5af47fc39dec24053f730f9a183",
+    "copie restaurée": "34caace492b663fdbde89916aebfb29ef110b5af47fc39dec24053f730f9a183",
+    "source finale": "34caace492b663fdbde89916aebfb29ef110b5af47fc39dec24053f730f9a183"
+  }
+}

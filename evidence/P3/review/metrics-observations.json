@@ -1,0 +1,114 @@
+{
+  "statut": "PASS",
+  "portée": "Recalcul des métriques de rendu du replay 1080p. Mesures locales Linux/SwiftShader.",
+  "protocole retenu": true,
+  "aucune mesure mouvement-écran": "GPU, périphériques physiques et Windows cible indisponibles.",
+  "moteurs": {
+    "pixi": [
+      {
+        "répétition": 1,
+        "métriques": {
+          "frameCount": 802,
+          "meanFps": 13.36,
+          "p95IntervalMs": 133.20000000000073,
+          "pctIntervalsOver100Ms": 12.968,
+          "p95DrawSubmitMs": 0.7
+        },
+        "durée échantillonnée ms": 60031.0,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      },
+      {
+        "répétition": 2,
+        "métriques": {
+          "frameCount": 752,
+          "meanFps": 12.506,
+          "p95IntervalMs": 150.0,
+          "pctIntervalsOver100Ms": 15.824,
+          "p95DrawSubmitMs": 0.5
+        },
+        "durée échantillonnée ms": 60131.0,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      },
+      {
+        "répétition": 3,
+        "métriques": {
+          "frameCount": 791,
+          "meanFps": 13.162,
+          "p95IntervalMs": 133.30000000001746,
+          "pctIntervalsOver100Ms": 14.791,
+          "p95DrawSubmitMs": 0.4
+        },
+        "durée échantillonnée ms": 60097.6,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      }
+    ],
+    "three": [
+      {
+        "répétition": 1,
+        "métriques": {
+          "frameCount": 1001,
+          "meanFps": 16.675,
+          "p95IntervalMs": 100.0,
+          "pctIntervalsOver100Ms": 3.397,
+          "p95DrawSubmitMs": 1.1
+        },
+        "durée échantillonnée ms": 60030.9,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      },
+      {
+        "répétition": 2,
+        "métriques": {
+          "frameCount": 1018,
+          "meanFps": 16.953,
+          "p95IntervalMs": 100.0,
+          "pctIntervalsOver100Ms": 3.733,
+          "p95DrawSubmitMs": 0.7
+        },
+        "durée échantillonnée ms": 60047.7,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      },
+      {
+        "répétition": 3,
+        "métriques": {
+          "frameCount": 1036,
+          "meanFps": 17.243,
+          "p95IntervalMs": 100.0,
+          "pctIntervalsOver100Ms": 3.861,
+          "p95DrawSubmitMs": 1.0
+        },
+        "durée échantillonnée ms": 60081.0,
+        "correspond au rapport": true,
+        "objectif 60 fps": false,
+        "minimum 30 fps": false
+      }
+    ]
+  },
+  "inférence MediaPipe interne sur image d’essai": {
+    "statut": "PASS",
+    "nombre d’appels": 30,
+    "p95 interne ms": 36.5,
+    "points": 478,
+    "coefficients": 52,
+    "visages trame vide": 0
+  },
+  "dispersion MediaPipe sur image fixe": {
+    "statut": "PASS",
+    "écarts types": {
+      "yaw": 0.0011167964267942536,
+      "pitch": 0.01838089522023155,
+      "roll": 0.010535366010704685,
+      "jawOpen": 0.0005012485932970909
+    },
+    "portée": "Image publique fixe souriante. La gigue du visage neutre en webcam reste BLOCKED."
+  }
+}

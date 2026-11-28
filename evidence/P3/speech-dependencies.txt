@@ -1,0 +1,13 @@
+Installation utilisée pour ce pilote
+Debian 13 trixie, amd64. Extraction locale des paquets dans /tmp, hors dépôt.
+apt-get update a vérifié InRelease avec /usr/share/keyrings/debian-archive-keyring.gpg.
+apt-get download a utilisé l’index amd64 signé de deb.debian.org/debian trixie main.
+Les paquets ne sont pas redistribués dans ce projet.
+Amont et licence : https://github.com/espeak-ng/espeak-ng/tree/1.52.0
+Méthode API : https://github.com/espeak-ng/espeak-ng/blob/1.52.0/src/include/espeak-ng/speak_lib.h
+
+SHA256 des paquets téléchargés
+7c239b30e419897313b5b8c98123cf3ec871cfedbf43bbb956b985a492e37f19  espeak-ng-data_1.52.0+dfsg-5_amd64.deb
+845886095f5be3ba7680c8e15de068f76d67600275cbd7b6f6c7d00e53c05b34  libespeak-ng1_1.52.0+dfsg-5_amd64.deb
+db95c30434707a60774ed9ad0193ba680e061ae7d99f354a1a93f147317a4ea5  libpcaudio0_1.3-1_amd64.deb
+07a1d67546465f07638be05f0931d79e0d6bb1a7831e1f67ac6611d1ba297009  libsonic0_0.2.0-13+b1_amd64.deb

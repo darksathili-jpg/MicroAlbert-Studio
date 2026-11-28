@@ -1,0 +1,191 @@
+{
+  "statut": "FAIL",
+  "portée": "Chargement de Studio sans accès webcam. Requêtes externes interceptées ou bloquées par CSP.",
+  "chromium": "156.0.8078.79",
+  "profil": "engine=pixi",
+  "témoin": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": null,
+    "inférence sans webcam": {
+      "status": "PASS",
+      "blankFaces": 0
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34389/studio/?engine=pixi",
+      "http://127.0.0.1:34389/studio/studio.css",
+      "http://127.0.0.1:34389/studio/studio.mjs",
+      "http://127.0.0.1:34389/studio/recording.mjs",
+      "http://127.0.0.1:34389/studio/renderer.mjs",
+      "http://127.0.0.1:34389/studio/replay.mjs",
+      "http://127.0.0.1:34389/studio/tracking.mjs",
+      "http://127.0.0.1:34389/studio/pixi-loader.mjs",
+      "http://127.0.0.1:34389/assets/avatar/manifest.json",
+      "http://127.0.0.1:34389/assets/avatar/layers/torso.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/neck.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/hair-back.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-right.png",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-left.png",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.js",
+      "http://127.0.0.1:34389/assets/avatar/layers/face.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-right.png",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.wasm",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-left.png",
+      "http://127.0.0.1:34389/studio/local/vision/face_landmarker.task",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-left.png"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [],
+    "cibles signalées": [],
+    "erreurs JavaScript": []
+  },
+  "requête injectée": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": {
+      "engine": "pixi",
+      "version": "8.23.0",
+      "graphics": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "layerCount": 19,
+      "portraitDimensions": {
+        "width": 2048,
+        "height": 2048,
+        "colorSpace": "sRGB"
+      }
+    },
+    "inférence sans webcam": {
+      "status": "PASS",
+      "blankFaces": 0
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34389/studio/?engine=pixi",
+      "http://127.0.0.1:34389/studio/studio.css",
+      "http://127.0.0.1:34389/studio/studio.mjs",
+      "http://127.0.0.1:34389/studio/review-injection.mjs",
+      "http://127.0.0.1:34389/studio/recording.mjs",
+      "http://127.0.0.1:34389/studio/renderer.mjs",
+      "http://127.0.0.1:34389/studio/replay.mjs",
+      "http://127.0.0.1:34389/studio/tracking.mjs",
+      "http://127.0.0.1:34389/studio/pixi-loader.mjs",
+      "http://127.0.0.1:34389/assets/avatar/manifest.json",
+      "http://127.0.0.1:34389/assets/avatar/layers/torso.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/neck.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/hair-back.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/face.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/brow-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/brow-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/mouth.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/upper-teeth.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lower-lip.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/moustache.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/hair-front.png",
+      "http://127.0.0.1:34389/node_modules/pixi.js/dist/pixi.min.js",
+      "http://127.0.0.1:34389/node_modules/pixi.js/dist/packages/unsafe-eval.min.js",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.js",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.wasm",
+      "http://127.0.0.1:34389/studio/local/vision/face_landmarker.task"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [
+      {
+        "uri": "https://microalbert-review.invalid/probe",
+        "directive": "connect-src"
+      }
+    ],
+    "cibles signalées": [
+      "https://microalbert-review.invalid/probe"
+    ],
+    "erreurs JavaScript": []
+  },
+  "restauration": {
+    "statut": "PASS",
+    "document HTTP": 200,
+    "runtime": {
+      "engine": "pixi",
+      "version": "8.23.0",
+      "graphics": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "layerCount": 19,
+      "portraitDimensions": {
+        "width": 2048,
+        "height": 2048,
+        "colorSpace": "sRGB"
+      }
+    },
+    "inférence sans webcam": {
+      "status": "PASS",
+      "blankFaces": 0
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34389/studio/?engine=pixi",
+      "http://127.0.0.1:34389/studio/studio.css",
+      "http://127.0.0.1:34389/studio/studio.mjs",
+      "http://127.0.0.1:34389/studio/recording.mjs",
+      "http://127.0.0.1:34389/studio/renderer.mjs",
+      "http://127.0.0.1:34389/studio/replay.mjs",
+      "http://127.0.0.1:34389/studio/tracking.mjs",
+      "http://127.0.0.1:34389/studio/pixi-loader.mjs",
+      "http://127.0.0.1:34389/assets/avatar/manifest.json",
+      "http://127.0.0.1:34389/assets/avatar/layers/torso.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/neck.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/hair-back.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/ear-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/face.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/eye-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/pupil-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lid-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/brow-right.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/brow-left.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/mouth.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/upper-teeth.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/lower-lip.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/moustache.png",
+      "http://127.0.0.1:34389/assets/avatar/layers/hair-front.png",
+      "http://127.0.0.1:34389/node_modules/pixi.js/dist/pixi.min.js",
+      "http://127.0.0.1:34389/node_modules/pixi.js/dist/packages/unsafe-eval.min.js",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.js",
+      "http://127.0.0.1:34389/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.wasm",
+      "http://127.0.0.1:34389/studio/local/vision/face_landmarker.task"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [],
+    "cibles signalées": [],
+    "erreurs JavaScript": []
+  },
+  "sha256 document": {
+    "initial": "5f7b20b1ad4ff3037f636a2d6100955214e369872ed5c45e1e3965a715efcb52",
+    "copie restaurée": "5f7b20b1ad4ff3037f636a2d6100955214e369872ed5c45e1e3965a715efcb52",
+    "source finale": "5f7b20b1ad4ff3037f636a2d6100955214e369872ed5c45e1e3965a715efcb52"
+  }
+}

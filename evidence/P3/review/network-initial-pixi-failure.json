@@ -1,0 +1,99 @@
+{
+  "statut": "FAIL",
+  "portée": "Chargement de Studio sans accès webcam. Requêtes externes interceptées ou bloquées par CSP.",
+  "chromium": "156.0.8078.79",
+  "profil": "engine=pixi&witness=1",
+  "témoin": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": null,
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34221/studio/?engine=pixi&witness=1",
+      "http://127.0.0.1:34221/studio/studio.css",
+      "http://127.0.0.1:34221/studio/studio.mjs",
+      "http://127.0.0.1:34221/studio/renderer.mjs",
+      "http://127.0.0.1:34221/studio/replay.mjs",
+      "http://127.0.0.1:34221/studio/tracking.mjs",
+      "http://127.0.0.1:34221/node_modules/pixi.js/dist/pixi.min.mjs"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [
+      {
+        "uri": "eval",
+        "directive": "script-src"
+      }
+    ],
+    "cibles signalées": [],
+    "erreurs JavaScript": [
+      "Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support."
+    ]
+  },
+  "requête injectée": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": null,
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34221/studio/?engine=pixi&witness=1",
+      "http://127.0.0.1:34221/studio/studio.css",
+      "http://127.0.0.1:34221/studio/studio.mjs",
+      "http://127.0.0.1:34221/studio/review-injection.mjs",
+      "http://127.0.0.1:34221/studio/renderer.mjs",
+      "http://127.0.0.1:34221/studio/replay.mjs",
+      "http://127.0.0.1:34221/studio/tracking.mjs",
+      "http://127.0.0.1:34221/node_modules/pixi.js/dist/pixi.min.mjs"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [
+      {
+        "uri": "https://microalbert-review.invalid/probe",
+        "directive": "connect-src"
+      },
+      {
+        "uri": "eval",
+        "directive": "script-src"
+      }
+    ],
+    "cibles signalées": [
+      "https://microalbert-review.invalid/probe"
+    ],
+    "erreurs JavaScript": [
+      "Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support."
+    ]
+  },
+  "restauration": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": null,
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:34221/studio/?engine=pixi&witness=1",
+      "http://127.0.0.1:34221/studio/studio.css",
+      "http://127.0.0.1:34221/studio/studio.mjs",
+      "http://127.0.0.1:34221/studio/renderer.mjs",
+      "http://127.0.0.1:34221/studio/replay.mjs",
+      "http://127.0.0.1:34221/studio/tracking.mjs",
+      "http://127.0.0.1:34221/node_modules/pixi.js/dist/pixi.min.mjs"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [
+      {
+        "uri": "eval",
+        "directive": "script-src"
+      }
+    ],
+    "cibles signalées": [],
+    "erreurs JavaScript": [
+      "Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support."
+    ]
+  },
+  "sha256 document": {
+    "initial": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669",
+    "copie restaurée": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669",
+    "source finale": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669"
+  }
+}

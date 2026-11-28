@@ -145,7 +145,7 @@ addEventListener('pagehide', () => {
   landmarker?.close();
 });
 try {
-  renderer = await createRenderer(canvas, { engine: q.get('engine') === 'three' ? 'three' : 'pixi', witness });
+  renderer = await createRenderer(canvas, { engine: q.get('engine') === 'pixi' ? 'pixi' : 'three', witness });
   renderer.draw(neutral);
   setStatus(witness ? 'Témoin géométrique · replay de test' : 'Rig prêt · choisissez un mode');
   replay.disabled = false;

@@ -1,0 +1,133 @@
+{
+  "statut": "PASS",
+  "portée": "Chargement de Studio sans accès webcam. Requêtes externes interceptées ou bloquées par CSP.",
+  "chromium": "156.0.8078.79",
+  "profil": "engine=three&witness=1",
+  "témoin": {
+    "statut": "PASS",
+    "document HTTP": 200,
+    "runtime": {
+      "engine": "three",
+      "version": "187",
+      "graphics": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "layerCount": 13,
+      "portraitDimensions": {
+        "width": 640,
+        "height": 640
+      }
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:38353/studio/?engine=three&witness=1",
+      "http://127.0.0.1:38353/studio/studio.css",
+      "http://127.0.0.1:38353/studio/studio.mjs",
+      "http://127.0.0.1:38353/studio/renderer.mjs",
+      "http://127.0.0.1:38353/studio/replay.mjs",
+      "http://127.0.0.1:38353/studio/tracking.mjs",
+      "http://127.0.0.1:38353/node_modules/three/build/three.module.js",
+      "http://127.0.0.1:38353/node_modules/three/build/three.core.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/SkeletonUtils.js",
+      "http://127.0.0.1:38353/studio/three/morph-plane.glb"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [],
+    "cibles signalées": [],
+    "erreurs JavaScript": []
+  },
+  "requête injectée": {
+    "statut": "FAIL",
+    "document HTTP": 200,
+    "runtime": {
+      "engine": "three",
+      "version": "187",
+      "graphics": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "layerCount": 13,
+      "portraitDimensions": {
+        "width": 640,
+        "height": 640
+      }
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:38353/studio/?engine=three&witness=1",
+      "http://127.0.0.1:38353/studio/studio.css",
+      "http://127.0.0.1:38353/studio/studio.mjs",
+      "http://127.0.0.1:38353/studio/review-injection.mjs",
+      "http://127.0.0.1:38353/studio/renderer.mjs",
+      "http://127.0.0.1:38353/studio/replay.mjs",
+      "http://127.0.0.1:38353/studio/tracking.mjs",
+      "http://127.0.0.1:38353/node_modules/three/build/three.module.js",
+      "http://127.0.0.1:38353/node_modules/three/build/three.core.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/SkeletonUtils.js",
+      "http://127.0.0.1:38353/studio/three/morph-plane.glb"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [
+      {
+        "uri": "https://microalbert-review.invalid/probe",
+        "directive": "connect-src"
+      }
+    ],
+    "cibles signalées": [
+      "https://microalbert-review.invalid/probe"
+    ],
+    "erreurs JavaScript": []
+  },
+  "restauration": {
+    "statut": "PASS",
+    "document HTTP": 200,
+    "runtime": {
+      "engine": "three",
+      "version": "187",
+      "graphics": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      },
+      "layerCount": 13,
+      "portraitDimensions": {
+        "width": 640,
+        "height": 640
+      }
+    },
+    "en-tête CSP": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3J5ThQnhDolx6EqjqAMncTo9GpfA0Jp90il9IXQ4Cxk='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'",
+    "erreurs HTTP": [],
+    "requêtes": [
+      "http://127.0.0.1:38353/studio/?engine=three&witness=1",
+      "http://127.0.0.1:38353/studio/studio.css",
+      "http://127.0.0.1:38353/studio/studio.mjs",
+      "http://127.0.0.1:38353/studio/renderer.mjs",
+      "http://127.0.0.1:38353/studio/replay.mjs",
+      "http://127.0.0.1:38353/studio/tracking.mjs",
+      "http://127.0.0.1:38353/node_modules/three/build/three.module.js",
+      "http://127.0.0.1:38353/node_modules/three/build/three.core.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "http://127.0.0.1:38353/node_modules/three/examples/jsm/utils/SkeletonUtils.js",
+      "http://127.0.0.1:38353/studio/three/morph-plane.glb"
+    ],
+    "externe interrompu": [],
+    "violations CSP": [],
+    "cibles signalées": [],
+    "erreurs JavaScript": []
+  },
+  "sha256 document": {
+    "initial": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669",
+    "copie restaurée": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669",
+    "source finale": "a16a2a34d609a91e58fef711b0b347e02d8a43ae3d26ee9c5fd36f3870971669"
+  }
+}

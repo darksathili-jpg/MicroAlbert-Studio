@@ -1,0 +1,132 @@
+{
+  "portée": "Présence des fichiers non vides et lecture des statuts explicites indiqués dans la liste. Les autres contrôles établissent le contenu de chaque preuve.",
+  "livrables obligatoires": {
+    "statut": "BLOCKED",
+    "pièces": {
+      "Prévol": {
+        "statut": "PASS",
+        "fichier": "evidence/P0/preflight.json",
+        "octets": 11946
+      },
+      "Intégrité des références": {
+        "statut": "PASS",
+        "fichier": "reference-lock.json",
+        "octets": 428
+      },
+      "Source graphique éditable": {
+        "statut": "PASS",
+        "fichier": "assets/avatar/microalbert.svg",
+        "octets": 44311
+      },
+      "Calques et provenance": {
+        "statut": "PASS",
+        "fichier": "assets/avatar/manifest.json",
+        "octets": 12164
+      },
+      "Montage neutre": {
+        "statut": "PASS",
+        "fichier": "assets/avatar/neutral.png",
+        "octets": 2209823
+      },
+      "Contrôle du montage sur trois fonds": {
+        "statut": "PASS",
+        "fichier": "evidence/P1/neutral-backgrounds.png",
+        "octets": 299975
+      },
+      "Modèle facial local": {
+        "statut": "PASS",
+        "fichier": "studio/local/vision/face_landmarker.task",
+        "octets": 3758596
+      },
+      "Moteur facial": {
+        "statut": "PASS",
+        "fichier": "studio/renderer.mjs",
+        "octets": 13293
+      },
+      "Comparatif expérimental": {
+        "statut": "PASS",
+        "fichier": "evidence/P2/renderer-benchmark.json",
+        "octets": 6261
+      },
+      "Mesures PixiJS brutes": {
+        "statut": "PASS",
+        "fichier": "evidence/P2/pixi-raw.csv",
+        "octets": 96469
+      },
+      "Mesures Three.js brutes": {
+        "statut": "PASS",
+        "fichier": "evidence/P2/three-raw.csv",
+        "octets": 127074
+      },
+      "Pilote de 60 secondes": {
+        "statut": "PASS",
+        "fichier": "evidence/P3/pilote.mp4",
+        "octets": 10584786
+      },
+      "Repères du pilote": {
+        "statut": "PASS",
+        "fichier": "evidence/P3/sync-reference.json",
+        "octets": 162165
+      },
+      "Mesures A/V du pilote": {
+        "statut": "PASS",
+        "fichier": "evidence/P3/sync-results.json",
+        "octets": 4531
+      },
+      "Revue indépendante": {
+        "statut": "PASS",
+        "fichier": "evidence/P3/review/decision.md",
+        "octets": 9735
+      },
+      "Latence physique et protocole de mesure": {
+        "statut": "BLOCKED",
+        "fichier": "evidence/P3/latency-physical.json",
+        "octets": 1253
+      },
+      "Approbation vidéo humaine": {
+        "statut": "BLOCKED",
+        "fichier": "evidence/P3/approval.md",
+        "motif": "Pièce manquante ou vide"
+      }
+    }
+  },
+  "injection preuve absente": {
+    "statut": "PASS",
+    "rôle": "Contrôle du montage sur trois fonds",
+    "témoin": {
+      "statut": "PASS",
+      "pièces": {
+        "Contrôle du montage sur trois fonds": {
+          "statut": "PASS",
+          "fichier": "evidence/P1/neutral-backgrounds.png",
+          "octets": 299975
+        }
+      }
+    },
+    "preuve retirée": {
+      "statut": "BLOCKED",
+      "pièces": {
+        "Contrôle du montage sur trois fonds": {
+          "statut": "BLOCKED",
+          "fichier": "evidence/P1/neutral-backgrounds.png",
+          "motif": "Pièce manquante ou vide"
+        }
+      }
+    },
+    "restauration": {
+      "statut": "PASS",
+      "pièces": {
+        "Contrôle du montage sur trois fonds": {
+          "statut": "PASS",
+          "fichier": "evidence/P1/neutral-backgrounds.png",
+          "octets": 299975
+        }
+      }
+    },
+    "sha256 de la preuve": {
+      "initial": "1c455bb3c8361fec0828d095dc23ca8643e1bd697e35e747d2b2285a6e94d328",
+      "copie restaurée": "1c455bb3c8361fec0828d095dc23ca8643e1bd697e35e747d2b2285a6e94d328",
+      "source finale": "1c455bb3c8361fec0828d095dc23ca8643e1bd697e35e747d2b2285a6e94d328"
+    }
+  }
+}

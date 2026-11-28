@@ -1,0 +1,1816 @@
+{
+  "source": "synthèse locale déterministe eSpeak NG",
+  "version": "1.52.0",
+  "language": "fr",
+  "wordsPerMinute": 140,
+  "durationMs": 60000,
+  "sampleRate": 22050,
+  "utterances": [
+    {
+      "text": "Bonjour, je suis microAlbert. Aujourd’hui, nous allons découvrir comment un modèle de langage transforme une phrase en une succession de tokens.",
+      "startMs": 10500,
+      "endMs": 19998.549,
+      "phonemes": [
+        {
+          "ipa": "b",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 330,
+          "endSample": 778,
+          "startMs": 10514.966,
+          "centerMs": 10525.125
+        },
+        {
+          "ipa": "ɔ̃",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 778,
+          "endSample": 3146,
+          "startMs": 10535.283,
+          "centerMs": 10588.98
+        },
+        {
+          "ipa": "ʒ",
+          "viseme": "sibilantes",
+          "relativeSample": 3146,
+          "endSample": 5130,
+          "startMs": 10642.676,
+          "centerMs": 10687.664
+        },
+        {
+          "ipa": "ˈu",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 5130,
+          "endSample": 10698,
+          "startMs": 10732.653,
+          "centerMs": 10858.912
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 10698,
+          "endSample": 11805,
+          "startMs": 10985.17,
+          "centerMs": 11010.272
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 11805,
+          "endSample": 16545,
+          "startMs": 11035.374,
+          "centerMs": 11142.857
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 16545,
+          "endSample": 16853,
+          "startMs": 11250.34,
+          "centerMs": 11257.324
+        },
+        {
+          "ipa": "ʒ",
+          "viseme": "sibilantes",
+          "relativeSample": 16853,
+          "endSample": 18261,
+          "startMs": 11264.308,
+          "centerMs": 11296.236
+        },
+        {
+          "ipa": "ə-",
+          "viseme": "schwa",
+          "relativeSample": 18261,
+          "endSample": 20497,
+          "startMs": 11328.163,
+          "centerMs": 11378.866
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 20497,
+          "endSample": 22396,
+          "startMs": 11429.569,
+          "centerMs": 11472.63
+        },
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 22396,
+          "endSample": 23676,
+          "startMs": 11515.692,
+          "centerMs": 11544.717
+        },
+        {
+          "ipa": "ˌi",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 23676,
+          "endSample": 26292,
+          "startMs": 11573.741,
+          "centerMs": 11633.061
+        },
+        {
+          "ipa": "m",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 26292,
+          "endSample": 27828,
+          "startMs": 11692.381,
+          "centerMs": 11727.211
+        },
+        {
+          "ipa": "i",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 27828,
+          "endSample": 30008,
+          "startMs": 11762.041,
+          "centerMs": 11811.474
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 30008,
+          "endSample": 30955,
+          "startMs": 11860.907,
+          "centerMs": 11882.381
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 30955,
+          "endSample": 32747,
+          "startMs": 11903.855,
+          "centerMs": 11944.49
+        },
+        {
+          "ipa": "ˈo",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 32747,
+          "endSample": 34923,
+          "startMs": 11985.125,
+          "centerMs": 12034.467
+        },
+        {
+          "ipa": "a",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 34923,
+          "endSample": 38251,
+          "startMs": 12083.81,
+          "centerMs": 12159.274
+        },
+        {
+          "ipa": "l",
+          "viseme": "autres consonnes",
+          "relativeSample": 38251,
+          "endSample": 39654,
+          "startMs": 12234.739,
+          "centerMs": 12266.553
+        },
+        {
+          "ipa": "b",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 39654,
+          "endSample": 40230,
+          "startMs": 12298.367,
+          "centerMs": 12311.429
+        },
+        {
+          "ipa": "ˈɛ",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 40230,
+          "endSample": 45542,
+          "startMs": 12324.49,
+          "centerMs": 12444.943
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 45542,
+          "endSample": 46785,
+          "startMs": 12565.397,
+          "centerMs": 12593.583
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 46785,
+          "endSample": 56288,
+          "startMs": 12621.769,
+          "centerMs": 12837.256
+        },
+        {
+          "ipa": "o",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 56288,
+          "endSample": 58592,
+          "startMs": 13052.744,
+          "centerMs": 13104.989
+        },
+        {
+          "ipa": "ʒ",
+          "viseme": "sibilantes",
+          "relativeSample": 58592,
+          "endSample": 59936,
+          "startMs": 13157.234,
+          "centerMs": 13187.71
+        },
+        {
+          "ipa": "u",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 59936,
+          "endSample": 62752,
+          "startMs": 13218.186,
+          "centerMs": 13282.041
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 62752,
+          "endSample": 64525,
+          "startMs": 13345.896,
+          "centerMs": 13386.1
+        },
+        {
+          "ipa": "d",
+          "viseme": "autres consonnes",
+          "relativeSample": 64525,
+          "endSample": 64909,
+          "startMs": 13426.304,
+          "centerMs": 13435.011
+        },
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 64909,
+          "endSample": 66061,
+          "startMs": 13443.719,
+          "centerMs": 13469.841
+        },
+        {
+          "ipa": "ˈi",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 66061,
+          "endSample": 69822,
+          "startMs": 13495.964,
+          "centerMs": 13581.247
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 69822,
+          "endSample": 74562,
+          "startMs": 13666.531,
+          "centerMs": 13774.014
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 74562,
+          "endSample": 76482,
+          "startMs": 13881.497,
+          "centerMs": 13925.034
+        },
+        {
+          "ipa": "u",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 76482,
+          "endSample": 78146,
+          "startMs": 13968.571,
+          "centerMs": 14006.304
+        },
+        {
+          "ipa": "z",
+          "viseme": "sibilantes",
+          "relativeSample": 78146,
+          "endSample": 79170,
+          "startMs": 14044.036,
+          "centerMs": 14067.256
+        },
+        {
+          "ipa": "a",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 79170,
+          "endSample": 81282,
+          "startMs": 14090.476,
+          "centerMs": 14138.367
+        },
+        {
+          "ipa": "l",
+          "viseme": "autres consonnes",
+          "relativeSample": 81282,
+          "endSample": 82690,
+          "startMs": 14186.259,
+          "centerMs": 14218.186
+        },
+        {
+          "ipa": "ˈɔ̃",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 82690,
+          "endSample": 84610,
+          "startMs": 14250.113,
+          "centerMs": 14293.651
+        },
+        {
+          "ipa": "d",
+          "viseme": "autres consonnes",
+          "relativeSample": 84610,
+          "endSample": 85890,
+          "startMs": 14337.188,
+          "centerMs": 14366.213
+        },
+        {
+          "ipa": "e",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 85890,
+          "endSample": 88999,
+          "startMs": 14395.238,
+          "centerMs": 14465.737
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 88999,
+          "endSample": 90075,
+          "startMs": 14536.236,
+          "centerMs": 14560.635
+        },
+        {
+          "ipa": "u",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 90075,
+          "endSample": 92187,
+          "startMs": 14585.034,
+          "centerMs": 14632.925
+        },
+        {
+          "ipa": "v",
+          "viseme": "labiodentales",
+          "relativeSample": 92187,
+          "endSample": 93275,
+          "startMs": 14680.816,
+          "centerMs": 14705.488
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 93275,
+          "endSample": 95515,
+          "startMs": 14730.159,
+          "centerMs": 14780.952
+        },
+        {
+          "ipa": "ˈi",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 95515,
+          "endSample": 97819,
+          "startMs": 14831.746,
+          "centerMs": 14883.991
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 97819,
+          "endSample": 99866,
+          "startMs": 14936.236,
+          "centerMs": 14982.653
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 99866,
+          "endSample": 100942,
+          "startMs": 15029.07,
+          "centerMs": 15053.469
+        },
+        {
+          "ipa": "ɔ",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 100942,
+          "endSample": 102990,
+          "startMs": 15077.868,
+          "centerMs": 15124.308
+        },
+        {
+          "ipa": "m",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 102990,
+          "endSample": 104654,
+          "startMs": 15170.748,
+          "centerMs": 15208.481
+        },
+        {
+          "ipa": "ˌɑ̃",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 104654,
+          "endSample": 106446,
+          "startMs": 15246.213,
+          "centerMs": 15286.848
+        },
+        {
+          "ipa": "œ̃",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 106446,
+          "endSample": 109247,
+          "startMs": 15327.483,
+          "centerMs": 15390.998
+        },
+        {
+          "ipa": "m",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 109247,
+          "endSample": 110911,
+          "startMs": 15454.512,
+          "centerMs": 15492.245
+        },
+        {
+          "ipa": "o",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 110911,
+          "endSample": 112319,
+          "startMs": 15529.977,
+          "centerMs": 15561.905
+        },
+        {
+          "ipa": "d",
+          "viseme": "autres consonnes",
+          "relativeSample": 112319,
+          "endSample": 113663,
+          "startMs": 15593.832,
+          "centerMs": 15624.308
+        },
+        {
+          "ipa": "ˈɛ",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 113663,
+          "endSample": 116799,
+          "startMs": 15654.785,
+          "centerMs": 15725.896
+        },
+        {
+          "ipa": "l",
+          "viseme": "autres consonnes",
+          "relativeSample": 116799,
+          "endSample": 118709,
+          "startMs": 15797.007,
+          "centerMs": 15840.317
+        },
+        {
+          "ipa": "d",
+          "viseme": "autres consonnes",
+          "relativeSample": 118709,
+          "endSample": 119093,
+          "startMs": 15883.628,
+          "centerMs": 15892.336
+        },
+        {
+          "ipa": "ə-",
+          "viseme": "schwa",
+          "relativeSample": 119093,
+          "endSample": 121166,
+          "startMs": 15901.043,
+          "centerMs": 15948.05
+        },
+        {
+          "ipa": "l",
+          "viseme": "autres consonnes",
+          "relativeSample": 121166,
+          "endSample": 122766,
+          "startMs": 15995.057,
+          "centerMs": 16031.338
+        },
+        {
+          "ipa": "ɑ̃",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 122766,
+          "endSample": 124366,
+          "startMs": 16067.619,
+          "centerMs": 16103.9
+        },
+        {
+          "ipa": "ɡ",
+          "viseme": "autres consonnes",
+          "relativeSample": 124366,
+          "endSample": 125902,
+          "startMs": 16140.181,
+          "centerMs": 16175.011
+        },
+        {
+          "ipa": "ˈa",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 125902,
+          "endSample": 128334,
+          "startMs": 16209.841,
+          "centerMs": 16264.989
+        },
+        {
+          "ipa": "ʒ",
+          "viseme": "sibilantes",
+          "relativeSample": 128334,
+          "endSample": 131204,
+          "startMs": 16320.136,
+          "centerMs": 16385.215
+        },
+        {
+          "ipa": "t",
+          "viseme": "autres consonnes",
+          "relativeSample": 131204,
+          "endSample": 132065,
+          "startMs": 16450.295,
+          "centerMs": 16469.819
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 132065,
+          "endSample": 133857,
+          "startMs": 16489.342,
+          "centerMs": 16529.977
+        },
+        {
+          "ipa": "ɑ̃",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 133857,
+          "endSample": 135619,
+          "startMs": 16570.612,
+          "centerMs": 16610.567
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 135619,
+          "endSample": 137518,
+          "startMs": 16650.522,
+          "centerMs": 16693.583
+        },
+        {
+          "ipa": "f",
+          "viseme": "labiodentales",
+          "relativeSample": 137518,
+          "endSample": 139495,
+          "startMs": 16736.644,
+          "centerMs": 16781.474
+        },
+        {
+          "ipa": "ˈɔ",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 139495,
+          "endSample": 142375,
+          "startMs": 16826.304,
+          "centerMs": 16891.61
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 142375,
+          "endSample": 143271,
+          "startMs": 16956.916,
+          "centerMs": 16977.234
+        },
+        {
+          "ipa": "m",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 143271,
+          "endSample": 144999,
+          "startMs": 16997.551,
+          "centerMs": 17036.735
+        },
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 144999,
+          "endSample": 146599,
+          "startMs": 17075.918,
+          "centerMs": 17112.2
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 146599,
+          "endSample": 148908,
+          "startMs": 17148.481,
+          "centerMs": 17200.839
+        },
+        {
+          "ipa": "f",
+          "viseme": "labiodentales",
+          "relativeSample": 148908,
+          "endSample": 150885,
+          "startMs": 17253.197,
+          "centerMs": 17298.027
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 150885,
+          "endSample": 152741,
+          "startMs": 17342.857,
+          "centerMs": 17384.943
+        },
+        {
+          "ipa": "ˈa",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 152741,
+          "endSample": 154597,
+          "startMs": 17427.029,
+          "centerMs": 17469.116
+        },
+        {
+          "ipa": "z",
+          "viseme": "sibilantes",
+          "relativeSample": 154597,
+          "endSample": 156069,
+          "startMs": 17511.202,
+          "centerMs": 17544.58
+        },
+        {
+          "ipa": "ɑ̃",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 156069,
+          "endSample": 158693,
+          "startMs": 17577.959,
+          "centerMs": 17637.46
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 158693,
+          "endSample": 160165,
+          "startMs": 17696.961,
+          "centerMs": 17730.34
+        },
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 160165,
+          "endSample": 161573,
+          "startMs": 17763.719,
+          "centerMs": 17795.646
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 161573,
+          "endSample": 163774,
+          "startMs": 17827.574,
+          "centerMs": 17877.483
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 163774,
+          "endSample": 165673,
+          "startMs": 17927.392,
+          "centerMs": 17970.454
+        },
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 165673,
+          "endSample": 168796,
+          "startMs": 18013.515,
+          "centerMs": 18084.331
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 168796,
+          "endSample": 169872,
+          "startMs": 18155.147,
+          "centerMs": 18179.546
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 169872,
+          "endSample": 171771,
+          "startMs": 18203.946,
+          "centerMs": 18247.007
+        },
+        {
+          "ipa": "ɛ",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 171771,
+          "endSample": 174093,
+          "startMs": 18290.068,
+          "centerMs": 18342.721
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 174093,
+          "endSample": 175992,
+          "startMs": 18395.374,
+          "centerMs": 18438.435
+        },
+        {
+          "ipa": "j",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 175992,
+          "endSample": 178168,
+          "startMs": 18481.497,
+          "centerMs": 18530.839
+        },
+        {
+          "ipa": "ˈɔ̃",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 178168,
+          "endSample": 180088,
+          "startMs": 18580.181,
+          "centerMs": 18623.719
+        },
+        {
+          "ipa": "d",
+          "viseme": "autres consonnes",
+          "relativeSample": 180088,
+          "endSample": 181560,
+          "startMs": 18667.256,
+          "centerMs": 18700.635
+        },
+        {
+          "ipa": "ə-",
+          "viseme": "schwa",
+          "relativeSample": 181560,
+          "endSample": 185182,
+          "startMs": 18734.014,
+          "centerMs": 18816.145
+        },
+        {
+          "ipa": "t",
+          "viseme": "autres consonnes",
+          "relativeSample": 185182,
+          "endSample": 186227,
+          "startMs": 18898.277,
+          "centerMs": 18921.973
+        },
+        {
+          "ipa": "ˈəʊ",
+          "viseme": "diphthongue arrondie",
+          "relativeSample": 186227,
+          "endSample": 191292,
+          "startMs": 18945.669,
+          "centerMs": 19060.522
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 191292,
+          "endSample": 192495,
+          "startMs": 19175.374,
+          "centerMs": 19202.653
+        },
+        {
+          "ipa": "ə",
+          "viseme": "schwa",
+          "relativeSample": 192495,
+          "endSample": 194671,
+          "startMs": 19229.932,
+          "centerMs": 19279.274
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 194671,
+          "endSample": 197437,
+          "startMs": 19328.617,
+          "centerMs": 19391.338
+        },
+        {
+          "ipa": "z",
+          "viseme": "sibilantes",
+          "relativeSample": 197437,
+          "endSample": 199940,
+          "startMs": 19454.059,
+          "centerMs": 19510.816
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 199940,
+          "endSample": 209443,
+          "startMs": 19567.574,
+          "centerMs": 19783.061
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 209443,
+          "endSample": 209443,
+          "startMs": 19998.549,
+          "centerMs": 19998.549
+        }
+      ]
+    },
+    {
+      "text": "Une question ? Où commence le prochain token ?",
+      "startMs": 28000,
+      "endMs": 31456.553,
+      "phonemes": [
+        {
+          "ipa": "y",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 0,
+          "endSample": 2432,
+          "startMs": 28000.0,
+          "centerMs": 28055.147
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 2432,
+          "endSample": 5649,
+          "startMs": 28110.295,
+          "centerMs": 28183.243
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 5649,
+          "endSample": 6725,
+          "startMs": 28256.19,
+          "centerMs": 28280.59
+        },
+        {
+          "ipa": "ɛ",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 6725,
+          "endSample": 8747,
+          "startMs": 28304.989,
+          "centerMs": 28350.839
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 8747,
+          "endSample": 10968,
+          "startMs": 28396.689,
+          "centerMs": 28447.052
+        },
+        {
+          "ipa": "t",
+          "viseme": "autres consonnes",
+          "relativeSample": 10968,
+          "endSample": 11529,
+          "startMs": 28497.415,
+          "centerMs": 28510.136
+        },
+        {
+          "ipa": "j",
+          "viseme": "voyelles fermées étirées",
+          "relativeSample": 11529,
+          "endSample": 14473,
+          "startMs": 28522.857,
+          "centerMs": 28589.615
+        },
+        {
+          "ipa": "ˈɔ̃",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 14473,
+          "endSample": 17995,
+          "startMs": 28656.372,
+          "centerMs": 28736.236
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 17995,
+          "endSample": 27498,
+          "startMs": 28816.1,
+          "centerMs": 29031.587
+        },
+        {
+          "ipa": "u",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 27498,
+          "endSample": 31059,
+          "startMs": 29247.075,
+          "centerMs": 29327.823
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 31059,
+          "endSample": 32135,
+          "startMs": 29408.571,
+          "centerMs": 29432.971
+        },
+        {
+          "ipa": "ɔ",
+          "viseme": "voyelles ouvertes arrondies",
+          "relativeSample": 32135,
+          "endSample": 33991,
+          "startMs": 29457.37,
+          "centerMs": 29499.456
+        },
+        {
+          "ipa": "m",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 33991,
+          "endSample": 35655,
+          "startMs": 29541.542,
+          "centerMs": 29579.274
+        },
+        {
+          "ipa": "ˈɑ̃",
+          "viseme": "voyelles ouvertes",
+          "relativeSample": 35655,
+          "endSample": 37482,
+          "startMs": 29617.007,
+          "centerMs": 29658.435
+        },
+        {
+          "ipa": "s",
+          "viseme": "sibilantes",
+          "relativeSample": 37482,
+          "endSample": 39381,
+          "startMs": 29699.864,
+          "centerMs": 29742.925
+        },
+        {
+          "ipa": "l",
+          "viseme": "autres consonnes",
+          "relativeSample": 39381,
+          "endSample": 41365,
+          "startMs": 29785.986,
+          "centerMs": 29830.975
+        },
+        {
+          "ipa": "ə-",
+          "viseme": "schwa",
+          "relativeSample": 41365,
+          "endSample": 43448,
+          "startMs": 29875.964,
+          "centerMs": 29923.197
+        },
+        {
+          "ipa": "p",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 43448,
+          "endSample": 44309,
+          "startMs": 29970.431,
+          "centerMs": 29989.955
+        },
+        {
+          "ipa": "ʁ",
+          "viseme": "autres consonnes",
+          "relativeSample": 44309,
+          "endSample": 45909,
+          "startMs": 30009.478,
+          "centerMs": 30045.76
+        },
+        {
+          "ipa": "o",
+          "viseme": "voyelles fermées arrondies",
+          "relativeSample": 45909,
+          "endSample": 47338,
+          "startMs": 30082.041,
+          "centerMs": 30114.444
+        },
+        {
+          "ipa": "ʃ",
+          "viseme": "sibilantes",
+          "relativeSample": 47338,
+          "endSample": 49753,
+          "startMs": 30146.848,
+          "centerMs": 30201.61
+        },
+        {
+          "ipa": "ˈɛ̃",
+          "viseme": "voyelles mi-ouvertes",
+          "relativeSample": 49753,
+          "endSample": 54448,
+          "startMs": 30256.372,
+          "centerMs": 30362.834
+        },
+        {
+          "ipa": "t",
+          "viseme": "autres consonnes",
+          "relativeSample": 54448,
+          "endSample": 55493,
+          "startMs": 30469.297,
+          "centerMs": 30492.993
+        },
+        {
+          "ipa": "ˈəʊ",
+          "viseme": "diphthongue arrondie",
+          "relativeSample": 55493,
+          "endSample": 60699,
+          "startMs": 30516.689,
+          "centerMs": 30634.739
+        },
+        {
+          "ipa": "k",
+          "viseme": "autres consonnes",
+          "relativeSample": 60699,
+          "endSample": 61902,
+          "startMs": 30752.789,
+          "centerMs": 30780.068
+        },
+        {
+          "ipa": "ə",
+          "viseme": "schwa",
+          "relativeSample": 61902,
+          "endSample": 64462,
+          "startMs": 30807.347,
+          "centerMs": 30865.397
+        },
+        {
+          "ipa": "n",
+          "viseme": "autres consonnes",
+          "relativeSample": 64462,
+          "endSample": 66714,
+          "startMs": 30923.447,
+          "centerMs": 30974.512
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 66714,
+          "endSample": 76217,
+          "startMs": 31025.578,
+          "centerMs": 31241.066
+        },
+        {
+          "ipa": "",
+          "viseme": "pauses et fermetures bilabiales",
+          "relativeSample": 76217,
+          "endSample": 76217,
+          "startMs": 31456.553,
+          "centerMs": 31456.553
+        }
+      ]
+    }
+  ],
+  "mouthCues": [
+    {
+      "ms": 10500,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 10525.125,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 10588.98,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 10687.664,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 10858.912,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 11010.272,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 11142.857,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 11257.324,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 11296.236,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 11378.866,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 11472.63,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 11544.717,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 11633.061,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 11727.211,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 11811.474,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 11882.381,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 11944.49,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 12034.467,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 12159.274,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 12266.553,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 12311.429,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 12444.943,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 12593.583,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 12837.256,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 13104.989,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 13187.71,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 13282.041,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 13386.1,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 13435.011,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 13469.841,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 13581.247,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 13774.014,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 13925.034,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 14006.304,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 14067.256,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 14138.367,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 14218.186,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 14293.651,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 14366.213,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 14465.737,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 14560.635,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 14632.925,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 14705.488,
+      "jawOpen": 0.13,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.27
+    },
+    {
+      "ms": 14780.952,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 14883.991,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 14982.653,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 15053.469,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 15124.308,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 15208.481,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 15286.848,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 15390.998,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 15492.245,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 15561.905,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 15624.308,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 15725.896,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 15840.317,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 15892.336,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 15948.05,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 16031.338,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 16103.9,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 16175.011,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 16264.989,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 16385.215,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 16469.819,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 16529.977,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 16610.567,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 16693.583,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 16781.474,
+      "jawOpen": 0.13,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.27
+    },
+    {
+      "ms": 16891.61,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 16977.234,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 17036.735,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 17112.2,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 17200.839,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 17298.027,
+      "jawOpen": 0.13,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.27
+    },
+    {
+      "ms": 17384.943,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 17469.116,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 17544.58,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 17637.46,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 17730.34,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 17795.646,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 17877.483,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 17970.454,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 18084.331,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 18179.546,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 18247.007,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 18342.721,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 18438.435,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 18530.839,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 18623.719,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 18700.635,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 18816.145,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 18921.973,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 19060.522,
+      "jawOpen": 0.45,
+      "mouthRound": 0.68,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 19202.653,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 19279.274,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 19391.338,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 19510.816,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 19783.061,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 19998.549,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 28000,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 28055.147,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 28183.243,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 28280.59,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 28350.839,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 28447.052,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 28510.136,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 28589.615,
+      "jawOpen": 0.24,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.91
+    },
+    {
+      "ms": 28736.236,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 29031.587,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 29327.823,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 29432.971,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 29499.456,
+      "jawOpen": 0.61,
+      "mouthRound": 0.77,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 29579.274,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 29658.435,
+      "jawOpen": 0.85,
+      "mouthRound": 0.04,
+      "mouthStretch": 0.34
+    },
+    {
+      "ms": 29742.925,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 29830.975,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 29923.197,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 29989.955,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 30045.76,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 30114.444,
+      "jawOpen": 0.29,
+      "mouthRound": 0.9,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 30201.61,
+      "jawOpen": 0.18,
+      "mouthRound": 0.11,
+      "mouthStretch": 0.26
+    },
+    {
+      "ms": 30362.834,
+      "jawOpen": 0.54,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.67
+    },
+    {
+      "ms": 30492.993,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 30634.739,
+      "jawOpen": 0.45,
+      "mouthRound": 0.68,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 30780.068,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 30865.397,
+      "jawOpen": 0.32,
+      "mouthRound": 0.18,
+      "mouthStretch": 0.22
+    },
+    {
+      "ms": 30974.512,
+      "jawOpen": 0.2,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.12
+    },
+    {
+      "ms": 31241.066,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    },
+    {
+      "ms": 31456.553,
+      "jawOpen": 0.0,
+      "mouthRound": 0.0,
+      "mouthStretch": 0.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Prévol": "evidence/P0/preflight.json",
+  "Intégrité des références": "reference-lock.json",
+  "Source graphique éditable": "assets/avatar/microalbert.svg",
+  "Calques et provenance": "assets/avatar/manifest.json",
+  "Montage neutre": "assets/avatar/neutral.png",
+  "Contrôle du montage sur trois fonds": "evidence/P1/neutral-backgrounds.png",
+  "Modèle facial local": "studio/local/vision/face_landmarker.task",
+  "Moteur facial": "studio/renderer.mjs",
+  "Comparatif expérimental": "evidence/P2/renderer-benchmark.json",
+  "Mesures PixiJS brutes": "evidence/P2/pixi-raw.csv",
+  "Mesures Three.js brutes": "evidence/P2/three-raw.csv",
+  "Pilote de 60 secondes": "evidence/P3/pilote.mp4",
+  "Repères du pilote": "evidence/P3/sync-reference.json",
+  "Mesures A/V du pilote": {
+    "fichier": "evidence/P3/sync-results.json",
+    "champ_statut": "status"
+  },
+  "Revue indépendante": "evidence/P3/review/decision.md",
+  "Latence physique et protocole de mesure": {
+    "fichier": "evidence/P3/latency-physical.json",
+    "champ_statut": "status"
+  },
+  "Approbation vidéo humaine": "evidence/P3/approval.md"
+}

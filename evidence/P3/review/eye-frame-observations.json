@@ -1,0 +1,103 @@
+{
+  "portée": "Analyse de la moitié d’image effectivement modifiée, de gauche/droite de l’écran vers l’anatomie.",
+  "moteurs": {
+    "pixi": {
+      "statut": "PASS",
+      "témoin": {
+        "statut": "PASS",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4328,
+            "côté anatomique correct": true
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 4616,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": true
+          }
+        }
+      },
+      "trames inversées": {
+        "statut": "FAIL",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 4616,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": false
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4328,
+            "côté anatomique correct": false
+          }
+        }
+      },
+      "restauration": {
+        "statut": "PASS",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4328,
+            "côté anatomique correct": true
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 4616,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": true
+          }
+        }
+      },
+      "copie restaurée identique": true
+    },
+    "three": {
+      "statut": "PASS",
+      "témoin": {
+        "statut": "PASS",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4360,
+            "côté anatomique correct": true
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 4641,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": true
+          }
+        }
+      },
+      "trames inversées": {
+        "statut": "FAIL",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 4641,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": false
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4360,
+            "côté anatomique correct": false
+          }
+        }
+      },
+      "restauration": {
+        "statut": "PASS",
+        "clignements": {
+          "left": {
+            "pixels modifiés moitié gauche": 0,
+            "pixels modifiés moitié droite": 4360,
+            "côté anatomique correct": true
+          },
+          "right": {
+            "pixels modifiés moitié gauche": 4641,
+            "pixels modifiés moitié droite": 0,
+            "côté anatomique correct": true
+          }
+        }
+      },
+      "copie restaurée identique": true
+    }
+  }
+}

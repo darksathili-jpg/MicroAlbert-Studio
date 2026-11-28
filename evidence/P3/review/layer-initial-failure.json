@@ -1,0 +1,57 @@
+{
+  "statut": "FAIL",
+  "portée": "Sensibilité du contrôle de structure aux substitutions sur le calque face.",
+  "calque testé": "layers/face.png",
+  "témoin": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-3iupztru/avatar/manifest.json"
+    ],
+    "code": 0,
+    "stdout": "PASS structure des actifs : 19 calques indépendants.\n",
+    "stderr": ""
+  },
+  "planche A01 brute": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-3iupztru/avatar/manifest.json"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "FAIL structure des actifs : PNG RGBA de dimensions communes requis pour face\n"
+  },
+  "planche A01 RGBA avec marge transparente": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-3iupztru/avatar/manifest.json"
+    ],
+    "code": 0,
+    "stdout": "PASS structure des actifs : 19 calques indépendants.\n",
+    "stderr": ""
+  },
+  "calque RGBA opaque": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-3iupztru/avatar/manifest.json"
+    ],
+    "code": 1,
+    "stdout": "",
+    "stderr": "FAIL structure des actifs : Calque vide ou absence de marge transparente pour face\n"
+  },
+  "restauration": {
+    "commande": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "tools/check_avatar.py",
+      "/tmp/microalbert-layer-review-3iupztru/avatar/manifest.json"
+    ],
+    "code": 0,
+    "stdout": "PASS structure des actifs : 19 calques indépendants.\n",
+    "stderr": ""
+  },
+  "copie restaurée identique": true,
+  "source identique": false
+}

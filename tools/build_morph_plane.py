@@ -25,10 +25,14 @@ layer.select_set(True)
 
 layer.shape_key_add(name="Basis")
 warp = layer.shape_key_add(name="Bow")
+turn = layer.shape_key_add(name="Turn")
 for index, (x, _, z) in enumerate(vertices):
     v = -z
-    warp.data[index].co.z -= 0.14 * (4 * x * (1 - x)) * (4 * v * (1 - v))
+    profile = (4 * x * (1 - x)) * (4 * v * (1 - v))
+    warp.data[index].co.z -= 0.14 * profile
+    turn.data[index].co.x += 0.08 * profile
 
+bpy.context.preferences.filepaths.save_version = 0
 bpy.ops.wm.save_as_mainfile(filepath=os.fspath(OUTPUT / "morph-plane.blend"))
 bpy.ops.export_scene.gltf(
     filepath=os.fspath(OUTPUT / "morph-plane.glb"),

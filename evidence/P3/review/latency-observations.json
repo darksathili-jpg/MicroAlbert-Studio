@@ -1,0 +1,26 @@
+{
+  "statut": "PASS",
+  "portée": "Contrôle du seuil, données de test synthétiques uniquement.",
+  "mesure réelle mouvement-écran": "BLOCKED",
+  "motif": "Dispositif de mesure physique étalonné et poste Windows cible indisponibles.",
+  "limite p95 ms": 150,
+  "délai artificiel ms": 200,
+  "témoin": {
+    "statut": "PASS",
+    "p95Ms synthétique": 60,
+    "objectif atteint": true,
+    "événements synthétiques": 30
+  },
+  "latence injectée": {
+    "statut": "FAIL",
+    "p95Ms synthétique": 260,
+    "objectif atteint": false,
+    "événements synthétiques": 30
+  },
+  "restauration": {
+    "statut": "PASS",
+    "p95Ms synthétique": 60,
+    "objectif atteint": true,
+    "événements synthétiques": 30
+  }
+}

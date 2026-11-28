@@ -3,7 +3,10 @@ import { neutral, normalize } from './replay.mjs';
 
 const rad = Math.PI / 180;
 const manifestUrl = new URL('../assets/avatar/manifest.json', import.meta.url);
-const bow = (u, v) => .14 * (4 * u * (1 - u)) * (4 * v * (1 - v));
+const curve = x => 4 * x * (1 - x);
+const bow = (u, v) => .14 * curve(u) * curve(v);
+const turnDisplacement = (u, v) => .08 * curve(u) * curve(v);
+const clampUnit = value => Math.max(0, Math.min(1, value));
 
 export const identity = [1, 0, 0, 1, 0, 0];
 
@@ -25,7 +28,7 @@ function orient(x, y, dx, dy, sx, sy, theta = 0) {
   ];
 }
 
-export function layerPose(layer, dimensions, expressions) {
+export function layerPose(layer, dimensions, expressions, face = null) {
   const { width, height } = dimensions;
   const { id, pivot } = layer;
   const left = id.endsWith('-left');
@@ -59,16 +62,34 @@ export function layerPose(layer, dimensions, expressions) {
     changes.dy = -(e.smile * .010 + e.jawOpen * .004) * height;
     changes.bend = -.7 * e.smile;
   }
-  if (id === 'face') changes.bend = .15 * e.jawOpen - .10 * e.smile;
+  const turn = face ? e.yaw / 20 : 0;
+  if (id === 'face') {
+    changes.bend = .15 * e.jawOpen - .10 * e.smile;
+  } else if (id.startsWith('ear-')) {
+    changes.dx -= turn * width * .014;
+    changes.sx *= 1 - side * turn * .22;
+  } else if (id === 'hair-back') {
+    changes.dx -= turn * width * .006;
+  } else if (id === 'hair-front') {
+    changes.dx += turn * width * .006;
+  } else if (face && id !== 'torso' && id !== 'neck') {
+    // Follow the horizontal warp at each feature's pivot. Its nearby tangent
+    // compresses the far side and expands the near side of the face.
+    const u = clampUnit((px - face.x) / face.texture.width);
+    const v = clampUnit((py - face.y) / face.texture.height);
+    changes.dx += turn * face.texture.width * turnDisplacement(u, v);
+    changes.sx *= 1 + turn * .32 * (1 - 2 * u) * curve(v);
+  }
+  const shape = { opacity: changes.a, bend: changes.bend, turn: id === 'face' ? turn : 0 };
   const local = orient(px, py, changes.dx, changes.dy, changes.sx, changes.sy, changes.theta);
-  if (id === 'torso') return { transform: local, opacity: changes.a, bend: changes.bend };
+  if (id === 'torso') return { transform: local, ...shape };
   const isNeck = id === 'neck';
   const strength = isNeck ? .23 : 1;
   const angle = strength * e.roll * rad;
   const head = orient(.5 * width, .60546875 * height,
     strength * e.yaw / 20 * width * .024, strength * e.pitch / 15 * height * .018,
     Math.cos(strength * e.yaw * rad * 1.62), Math.cos(strength * e.pitch * rad * 1.22), angle);
-  return { transform: combine(head, local), opacity: changes.a, bend: changes.bend };
+  return { transform: combine(head, local), ...shape };
 }
 
 function loadImage(url) {
@@ -183,7 +204,7 @@ function graphicsInfo(gl) {
   };
 }
 
-async function pixiRenderer(canvas, portrait) {
+async function pixiRenderer(canvas, portrait, perspective) {
   const { Application, Mesh, MeshGeometry, Texture, VERSION } = await loadPixi();
   const app = new Application();
   await app.init({ canvas, width: canvas.width, height: canvas.height, preference: 'webgl',
@@ -191,6 +212,7 @@ async function pixiRenderer(canvas, portrait) {
   });
   const { uvs, indices } = grid();
   const layout = fit(canvas, portrait.canvas);
+  const face = perspective ? portrait.layers.find(layer => layer.id === 'face') : null;
   const meshes = portrait.layers.map(layer => {
     const geometry = new MeshGeometry({ positions: new Float32Array(uvs.length), uvs, indices });
     const mesh = new Mesh({ geometry, texture: Texture.from(layer.texture) });
@@ -203,7 +225,7 @@ async function pixiRenderer(canvas, portrait) {
     draw(expression) {
       for (let n = 0; n < portrait.layers.length; n++) {
         const layer = portrait.layers[n];
-        const { transform, opacity, bend } = layerPose(layer, portrait.canvas, expression);
+        const { transform, opacity, bend, turn } = layerPose(layer, portrait.canvas, expression, face);
         const [a, b, c, d, tx, ty] = combine(layout, transform);
         const mesh = meshes[n];
         mesh.alpha = opacity;
@@ -211,7 +233,7 @@ async function pixiRenderer(canvas, portrait) {
         for (let i = 0; i < uvs.length; i += 2) {
           const u = uvs[i];
           const v = uvs[i + 1];
-          const x = layer.x + layer.texture.width * u;
+          const x = layer.x + layer.texture.width * (u + turn * turnDisplacement(u, v));
           const y = layer.y + layer.texture.height * (v + bend * bow(u, v));
           positions[i] = a * x + c * y + tx;
           positions[i + 1] = b * x + d * y + ty;
@@ -223,12 +245,12 @@ async function pixiRenderer(canvas, portrait) {
   };
 }
 
-async function threeRenderer(canvas, portrait) {
+async function threeRenderer(canvas, portrait, perspective) {
   const THREE = await import('../node_modules/three/build/three.module.js');
   const { GLTFLoader } = await import('../node_modules/three/examples/jsm/loaders/GLTFLoader.js');
   const rig = await new GLTFLoader().loadAsync(new URL('./three/morph-plane.glb', import.meta.url).href);
   const original = rig.scene.getObjectByName('PortraitLayer');
-  if (!original?.isMesh || !original.geometry.morphAttributes.position?.length) {
+  if (!original?.isMesh || original.geometry.morphAttributes.position?.length !== 2) {
     throw new Error('Le GLB doit contenir le morph target de la grille.');
   }
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, preserveDrawingBuffer: true });
@@ -238,6 +260,7 @@ async function threeRenderer(canvas, portrait) {
   const camera = new THREE.OrthographicCamera(0, canvas.width, 0, -canvas.height, .1, 10);
   camera.position.z = 2;
   const layout = fit(canvas, portrait.canvas);
+  const face = perspective ? portrait.layers.find(layer => layer.id === 'face') : null;
   const meshes = portrait.layers.map((layer, index) => {
     const texture = new THREE.CanvasTexture(layer.texture);
     texture.colorSpace = THREE.SRGBColorSpace;
@@ -258,23 +281,24 @@ async function threeRenderer(canvas, portrait) {
     draw(expression) {
       for (let n = 0; n < portrait.layers.length; n++) {
         const layer = portrait.layers[n];
-        const { transform, opacity, bend } = layerPose(layer, portrait.canvas, expression);
+        const { transform, opacity, bend, turn } = layerPose(layer, portrait.canvas, expression, face);
         const preScale = [layer.texture.width, 0, 0, layer.texture.height, layer.x, layer.y];
         const [a, b, c, d, tx, ty] = combine(layout, combine(transform, preScale));
         const mesh = meshes[n];
         mesh.matrix.set(a, -c, 0, tx, -b, d, 0, -ty, 0, 0, 1, 0, 0, 0, 0, 1);
         mesh.matrixWorldNeedsUpdate = true;
         mesh.material.opacity = opacity;
-        mesh.morphTargetInfluences[0] = bend;
+        mesh.morphTargetInfluences[mesh.morphTargetDictionary.Bow] = bend;
+        mesh.morphTargetInfluences[mesh.morphTargetDictionary.Turn] = turn;
       }
       renderer.render(scene, camera);
     },
   };
 }
 
-export async function createRenderer(canvas, { engine = 'pixi', witness = false } = {}) {
+export async function createRenderer(canvas, { engine = 'pixi', witness = false, perspective = true } = {}) {
   const portrait = witness ? witnessPortrait() : await loadPortrait();
-  const renderer = await (engine === 'three' ? threeRenderer : pixiRenderer)(canvas, portrait);
+  const renderer = await (engine === 'three' ? threeRenderer : pixiRenderer)(canvas, portrait, perspective);
   return {
     engine, version: renderer.version, graphics: renderer.graphics,
     layerCount: portrait.layers.length, portraitDimensions: portrait.canvas,
