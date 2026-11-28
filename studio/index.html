@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MicroAlbert Studio · Pilote</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/studio/studio.css">
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+  <script type="module" src="/studio/studio.mjs"></script>
+</head>
+<body>
+  <main>
+    <header><h1>MicroAlbert Studio</h1><p id="status" role="status">Chargement du rig…</p></header>
+    <canvas id="portrait" width="1920" height="1080" aria-label="Portrait animé de microAlbert"></canvas>
+    <div id="controls">
+      <button id="replay" disabled>Lire le replay</button>
+      <button id="camera" disabled>Activer la webcam locale</button>
+      <button id="calibrate" disabled>Calibrer le visage neutre</button>
+      <button id="record" disabled>Enregistrer avec le micro</button>
+      <a id="record-download" download="microalbert.webm" hidden>Enregistrer la vidéo WebM</a>
+    </div>
+    <p id="record-status" role="status"></p>
+    <video id="input" playsinline muted hidden></video>
+  </main>
+</body>
+</html>

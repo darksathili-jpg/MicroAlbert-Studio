@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "browser": "156.0.8078.79",
+  "results": [
+    {
+      "engine": {
+        "engine": "pixi",
+        "version": "8.23.0",
+        "graphics": {
+          "vendor": "Google Inc. (Google)",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "layerCount": 19,
+        "portraitDimensions": {
+          "width": 2048,
+          "height": 2048,
+          "colorSpace": "sRGB"
+        }
+      },
+      "replayFrameHashes": [
+        "eaeca01a5d2622ee0b3091759fccc66cc821ba2c405b90933ec61d4533249d42",
+        "7967af5b9dafab05bc8d80ca735240e85c4f0d9deb781cde922af7ecd18b4db9",
+        "eaeca01a5d2622ee0b3091759fccc66cc821ba2c405b90933ec61d4533249d42"
+      ],
+      "cameraStatus": "Webcam indisponible · NotFoundError · Requested device not found",
+      "requests": [
+        "localhost/studio/?engine=pixi",
+        "localhost/studio/studio.css",
+        "localhost/studio/studio.mjs",
+        "localhost/studio/renderer.mjs",
+        "localhost/studio/replay.mjs",
+        "localhost/studio/tracking.mjs",
+        "localhost/studio/pixi-loader.mjs",
+        "localhost/assets/avatar/manifest.json",
+        "localhost/assets/avatar/layers/torso.png",
+        "localhost/assets/avatar/layers/neck.png",
+        "localhost/assets/avatar/layers/hair-back.png",
+        "localhost/assets/avatar/layers/ear-right.png",
+        "localhost/assets/avatar/layers/ear-left.png",
+        "localhost/assets/avatar/layers/face.png",
+        "localhost/assets/avatar/layers/eye-right.png",
+        "localhost/assets/avatar/layers/eye-left.png",
+        "localhost/assets/avatar/layers/pupil-right.png",
+        "localhost/assets/avatar/layers/pupil-left.png",
+        "localhost/assets/avatar/layers/lid-right.png",
+        "localhost/assets/avatar/layers/lid-left.png",
+        "localhost/assets/avatar/layers/brow-right.png",
+        "localhost/assets/avatar/layers/brow-left.png",
+        "localhost/assets/avatar/layers/mouth.png",
+        "localhost/assets/avatar/layers/upper-teeth.png",
+        "localhost/assets/avatar/layers/lower-lip.png",
+        "localhost/assets/avatar/layers/moustache.png",
+        "localhost/assets/avatar/layers/hair-front.png",
+        "localhost/node_modules/pixi.js/dist/pixi.min.js",
+        "localhost/node_modules/pixi.js/dist/packages/unsafe-eval.min.js",
+        "localhost/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs",
+        "localhost/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.js",
+        "localhost/node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.wasm",
+        "localhost/studio/local/vision/face_landmarker.task"
+      ],
+      "externalRequests": [],
+      "httpOrRuntimeErrors": [],
+      "cspViolations": []
+    },
+    {
+      "engine": {
+        "engine": "three",
+        "version": "187",
+        "graphics": {
+          "vendor": "Google Inc. (Google)",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "layerCount": 19,
+        "portraitDimensions": {
+          "width": 2048,
+          "height": 2048,
+          "colorSpace": "sRGB"
+        }
+      },
+      "replayFrameHashes": [
+        "ace6fe56fe3df600cf4fc06ac1e7626c82c2afdc2552287a9a84267b25528356",
+        "689c5b07797cc54f38ecf650ad1b7be9a43c514ec63a8cdaaa798eab2dd580fb",
+        "ace6fe56fe3df600cf4fc06ac1e7626c82c2afdc2552287a9a84267b25528356"
+      ],
+      "cameraStatus": null,
+      "requests": [
+        "localhost/studio/?engine=three",
+        "localhost/studio/studio.css",
+        "localhost/studio/studio.mjs",
+        "localhost/studio/renderer.mjs",
+        "localhost/studio/replay.mjs",
+        "localhost/studio/tracking.mjs",
+        "localhost/studio/pixi-loader.mjs",
+        "localhost/assets/avatar/manifest.json",
+        "localhost/assets/avatar/layers/torso.png",
+        "localhost/assets/avatar/layers/neck.png",
+        "localhost/assets/avatar/layers/hair-back.png",
+        "localhost/assets/avatar/layers/ear-right.png",
+        "localhost/assets/avatar/layers/ear-left.png",
+        "localhost/assets/avatar/layers/face.png",
+        "localhost/assets/avatar/layers/eye-right.png",
+        "localhost/assets/avatar/layers/eye-left.png",
+        "localhost/assets/avatar/layers/pupil-right.png",
+        "localhost/assets/avatar/layers/pupil-left.png",
+        "localhost/assets/avatar/layers/lid-right.png",
+        "localhost/assets/avatar/layers/lid-left.png",
+        "localhost/assets/avatar/layers/brow-right.png",
+        "localhost/assets/avatar/layers/brow-left.png",
+        "localhost/assets/avatar/layers/mouth.png",
+        "localhost/assets/avatar/layers/upper-teeth.png",
+        "localhost/assets/avatar/layers/lower-lip.png",
+        "localhost/assets/avatar/layers/moustache.png",
+        "localhost/assets/avatar/layers/hair-front.png",
+        "localhost/node_modules/three/build/three.module.js",
+        "localhost/node_modules/three/build/three.core.js",
+        "localhost/node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+        "localhost/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+        "localhost/node_modules/three/examples/jsm/utils/SkeletonUtils.js",
+        "localhost/studio/three/morph-plane.glb"
+      ],
+      "externalRequests": [],
+      "httpOrRuntimeErrors": [],
+      "cspViolations": []
+    }
+  ]
+}

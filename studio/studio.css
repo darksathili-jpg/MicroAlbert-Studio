@@ -1,0 +1,16 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #28201e; background: #f7f2eb; }
+body { margin: 0; }
+main { margin: 0 auto; max-width: 75rem; padding: 1.5rem; }
+header { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: baseline; }
+h1 { font-size: 1.25rem; margin: 0; }
+#status { font-size: .9rem; color: #534446; }
+canvas { display: block; width: 100%; height: auto; }
+#controls { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+button { font: inherit; padding: .55rem .8rem; border: 1px solid #7c4a50; border-radius: .25rem; background: #fffaf4; color: inherit; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+[data-capture] { background: transparent; }
+[data-capture] main { max-width: none; padding: 0; }
+[data-capture] header, [data-capture] #controls { display: none; }
+#record-download { align-self: center; color: #68333c; }
+#record-status { color: #534446; font-size: .9rem; }
+#record-status:empty, [data-capture] #record-status { display: none; }

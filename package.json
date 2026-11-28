@@ -1,0 +1,14 @@
+{
+  "name": "microalbert-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-isolation=none studio/*.test.mjs",
+    "serve": "python tools/serve.py"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.32",
+    "pixi.js": "8.23.0",
+    "three": "0.187.0"
+  }
+}
