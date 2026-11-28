@@ -1,0 +1,27 @@
+$ inkscape --version
+Inkscape 1.4 (e7c3feb100, 2024-10-09)
+$ python -c "from PIL import Image; print(Image.__version__)"
+13.0.0
+$ python tools/export_avatar.py --verify
+19 independent layers and neutral montage verified
+$ Inspect published dimensions, alpha range and nontransparent bounds
+neutral.png RGBA (2048, 2048) (0, 255) (96, 103, 1952, 2048) sRGB chunk: 0
+layers/torso.png RGBA (2048, 2048) (0, 255) (96, 1364, 1952, 2048) sRGB chunk: 0
+layers/neck.png RGBA (2048, 2048) (0, 255) (806, 1244, 1234, 1547) sRGB chunk: 0
+layers/hair-back.png RGBA (2048, 2048) (0, 255) (339, 357, 1743, 1293) sRGB chunk: 0
+layers/ear-right.png RGBA (2048, 2048) (0, 255) (606, 811, 755, 1097) sRGB chunk: 0
+layers/ear-left.png RGBA (2048, 2048) (0, 255) (1293, 811, 1442, 1097) sRGB chunk: 0
+layers/face.png RGBA (2048, 2048) (0, 255) (654, 515, 1394, 1404) sRGB chunk: 0
+layers/eye-right.png RGBA (2048, 2048) (0, 255) (748, 828, 949, 941) sRGB chunk: 0
+layers/eye-left.png RGBA (2048, 2048) (0, 255) (1099, 828, 1300, 941) sRGB chunk: 0
+layers/pupil-right.png RGBA (2048, 2048) (0, 255) (823, 837, 893, 915) sRGB chunk: 0
+layers/pupil-left.png RGBA (2048, 2048) (0, 255) (1155, 837, 1225, 915) sRGB chunk: 0
+layers/lid-right.png RGBA (2048, 2048) (0, 255) (746, 823, 948, 935) sRGB chunk: 0
+layers/lid-left.png RGBA (2048, 2048) (0, 255) (1100, 823, 1302, 935) sRGB chunk: 0
+layers/brow-right.png RGBA (2048, 2048) (0, 255) (743, 756, 947, 823) sRGB chunk: 0
+layers/brow-left.png RGBA (2048, 2048) (0, 255) (1101, 756, 1305, 823) sRGB chunk: 0
+layers/mouth.png RGBA (2048, 2048) (0, 255) (894, 1137, 1154, 1238) sRGB chunk: 0
+layers/upper-teeth.png RGBA (2048, 2048) (0, 255) (924, 1142, 1124, 1177) sRGB chunk: 0
+layers/lower-lip.png RGBA (2048, 2048) (0, 255) (900, 1150, 1148, 1228) sRGB chunk: 0
+layers/moustache.png RGBA (2048, 2048) (0, 255) (770, 1069, 1278, 1199) sRGB chunk: 0
+layers/hair-front.png RGBA (2048, 2048) (0, 255) (531, 103, 1651, 899) sRGB chunk: 0

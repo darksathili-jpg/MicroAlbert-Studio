@@ -1,0 +1,420 @@
+{
+  "canvas": {
+    "width": 2048,
+    "height": 2048,
+    "colorSpace": "sRGB"
+  },
+  "source": "microalbert.svg",
+  "neutral": "neutral.png",
+  "pivotConvention": "normalized [x,y] from upper left; left/right anatomical",
+  "translationUnits": "pixels on the 1024 × 1024 source grid",
+  "eyeMasks": {
+    "viewBox": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "right": "M377 445q22-32 52-26 27 2 42 24-22 9-45 13-32 3-49-11Z",
+    "left": "M647 445q-22-32-52-26-27 2-42 24 22 9 45 13 32 3 49-11Z"
+  },
+  "layers": [
+    {
+      "id": "torso",
+      "file": "layers/torso.png",
+      "z": 0,
+      "pivot": [
+        0.5,
+        0.9296875
+      ],
+      "parent": null,
+      "motion": {
+        "rollDegrees": [
+          -3,
+          3
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "b0a22fb01778323d15b6e0edb12d89d6c3c8b86c740697bf287411b40cdc7f86"
+    },
+    {
+      "id": "neck",
+      "file": "layers/neck.png",
+      "z": 1,
+      "pivot": [
+        0.5,
+        0.6982421875
+      ],
+      "parent": "torso",
+      "motion": {
+        "yawDegrees": [
+          -20,
+          20
+        ],
+        "rollDegrees": [
+          -15,
+          15
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "4615d3e5c4563e893ad1478fcb773a497b78dc8e1fe67755651c34a20c44e217"
+    },
+    {
+      "id": "hair-back",
+      "file": "layers/hair-back.png",
+      "z": 2,
+      "pivot": [
+        0.5,
+        0.60546875
+      ],
+      "parent": "face",
+      "motion": {
+        "lagDegrees": [
+          -3,
+          3
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "40b83f8868ddf1d142313a30be8204aa0cc2adf97897266afa2ee228ed044005"
+    },
+    {
+      "id": "ear-right",
+      "file": "layers/ear-right.png",
+      "z": 3,
+      "pivot": [
+        0.33984375,
+        0.47265625
+      ],
+      "parent": "face",
+      "motion": {
+        "translateX": [
+          -9,
+          9
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "3d025c7db2ba7aa4f8413babdba3e473722e162f55455c9dd66e4a42c0414354"
+    },
+    {
+      "id": "ear-left",
+      "file": "layers/ear-left.png",
+      "z": 4,
+      "pivot": [
+        0.66015625,
+        0.47265625
+      ],
+      "parent": "face",
+      "motion": {
+        "translateX": [
+          -9,
+          9
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "265f4b4b0bcbb1906c20aa51edcfbd508a53ca6961733884209e11311b667e36"
+    },
+    {
+      "id": "face",
+      "file": "layers/face.png",
+      "z": 5,
+      "pivot": [
+        0.5,
+        0.60546875
+      ],
+      "parent": "neck",
+      "motion": {
+        "yawDegrees": [
+          -20,
+          20
+        ],
+        "pitchDegrees": [
+          -15,
+          15
+        ],
+        "rollDegrees": [
+          -15,
+          15
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "aca49504b3db7e3cd3a5a4bb2390e218df9fa0dc46fdbde54abbb2dcbf69702e"
+    },
+    {
+      "id": "eye-right",
+      "file": "layers/eye-right.png",
+      "z": 6,
+      "pivot": [
+        0.4189453125,
+        0.4326171875
+      ],
+      "parent": "face",
+      "motion": {
+        "scaleY": [
+          0,
+          1
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "5c54739e4925e1ee1cbcab454410a070df80939862fd072f05771531a8afe7d9"
+    },
+    {
+      "id": "eye-left",
+      "file": "layers/eye-left.png",
+      "z": 7,
+      "pivot": [
+        0.5810546875,
+        0.4326171875
+      ],
+      "parent": "face",
+      "motion": {
+        "scaleY": [
+          0,
+          1
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "be1c09ef30f676c4028268c8c7d78cda927f5b9c74b9db0a51cf020649f70f7e"
+    },
+    {
+      "id": "pupil-right",
+      "file": "layers/pupil-right.png",
+      "z": 8,
+      "pivot": [
+        0.4189453125,
+        0.427734375
+      ],
+      "parent": "eye-right",
+      "motion": {
+        "translateX": [
+          -24,
+          24
+        ],
+        "translateY": [
+          -9,
+          9
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "c0ba79f26bd5a3fd04cc1412d50ead70cbe5a0c4bf5735464e2ea86e5a34f2f3"
+    },
+    {
+      "id": "pupil-left",
+      "file": "layers/pupil-left.png",
+      "z": 9,
+      "pivot": [
+        0.5810546875,
+        0.427734375
+      ],
+      "parent": "eye-left",
+      "motion": {
+        "translateX": [
+          -24,
+          24
+        ],
+        "translateY": [
+          -9,
+          9
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "25fbf251e246810ba890aa5788c253a81536144ca0dd9d7b020f42d7550f7533"
+    },
+    {
+      "id": "lid-right",
+      "file": "layers/lid-right.png",
+      "z": 10,
+      "pivot": [
+        0.4189453125,
+        0.4326171875
+      ],
+      "parent": "face",
+      "motion": {
+        "blink": [
+          0,
+          1
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "9a51ab7c4923279bf845311a138fd0a2f34e563a4f14558ee2e2c06db0e7b224"
+    },
+    {
+      "id": "lid-left",
+      "file": "layers/lid-left.png",
+      "z": 11,
+      "pivot": [
+        0.5810546875,
+        0.4326171875
+      ],
+      "parent": "face",
+      "motion": {
+        "blink": [
+          0,
+          1
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "2c6feb642b8d3c9d4c674a993a3794cf3a1c92103e66d83760d66fba309ad37d"
+    },
+    {
+      "id": "brow-right",
+      "file": "layers/brow-right.png",
+      "z": 12,
+      "pivot": [
+        0.41796875,
+        0.3876953125
+      ],
+      "parent": "face",
+      "motion": {
+        "translateY": [
+          -16,
+          8
+        ],
+        "rollDegrees": [
+          -8,
+          8
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "dc38463ef7910e5bffc80238edd6e34113d2e7a0a44708ca3e4f8714421f018d"
+    },
+    {
+      "id": "brow-left",
+      "file": "layers/brow-left.png",
+      "z": 13,
+      "pivot": [
+        0.58203125,
+        0.3876953125
+      ],
+      "parent": "face",
+      "motion": {
+        "translateY": [
+          -16,
+          8
+        ],
+        "rollDegrees": [
+          -8,
+          8
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "48fb46beb2d026fda86de2943d2e547bcf90e421e7d921328d7727fc804132c7"
+    },
+    {
+      "id": "mouth",
+      "file": "layers/mouth.png",
+      "z": 14,
+      "pivot": [
+        0.5,
+        0.5625
+      ],
+      "parent": "face",
+      "motion": {
+        "scaleX": [
+          0.47,
+          1.28
+        ],
+        "scaleY": [
+          0.12,
+          1.35
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "1fc6855d0a0569005caadcd6782fa7fc485d45673d8a889cf450f0a03798043e"
+    },
+    {
+      "id": "upper-teeth",
+      "file": "layers/upper-teeth.png",
+      "z": 15,
+      "pivot": [
+        0.5,
+        0.5625
+      ],
+      "parent": "mouth",
+      "motion": {
+        "visibility": [
+          0,
+          1
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "f0ec6c9b386f1655e9eb89ac0881041cda44220ee80234333df744c911612a4c"
+    },
+    {
+      "id": "lower-lip",
+      "file": "layers/lower-lip.png",
+      "z": 16,
+      "pivot": [
+        0.5,
+        0.5625
+      ],
+      "parent": "mouth",
+      "motion": {
+        "translateY": [
+          -3,
+          8
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "1bc35ac475e6e52d7414c0062b83501931a7e7bf4331cb24cb190d087cf21bfc"
+    },
+    {
+      "id": "moustache",
+      "file": "layers/moustache.png",
+      "z": 17,
+      "pivot": [
+        0.5,
+        0.533203125
+      ],
+      "parent": "face",
+      "motion": {
+        "translateY": [
+          -4,
+          5
+        ],
+        "rollDegrees": [
+          -2,
+          2
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "9d99eb84ab74eba319623b1d375f2a6e6d328a67993991d1de8f0c6127a1467e"
+    },
+    {
+      "id": "hair-front",
+      "file": "layers/hair-front.png",
+      "z": 18,
+      "pivot": [
+        0.5,
+        0.60546875
+      ],
+      "parent": "face",
+      "motion": {
+        "lagDegrees": [
+          -3,
+          3
+        ]
+      },
+      "provenance": "Reconstruction vectorielle manuelle d’après references/A01-validee.png et references/original.webp",
+      "license": "Ressource de projet dérivée des références contractuelles, sans licence tierce ajoutée",
+      "sha256": "4ef7331006edb90c9d7babb62918e1046c3e8ab67a24a7ae76f4dc57e55f3bdd"
+    }
+  ]
+}
